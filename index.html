@@ -5,21 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nima Yadollahi</title>
   <link rel="stylesheet" href="stylesheets/styles.css">
-  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Patrick+Hand&family=Lora:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stylesheets/pygment_trac.css">
+  <!-- Font Awesome for GitHub, LinkedIn, Email, and CV icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
-  <div class="ambient-background" aria-hidden="true"></div>
-
+  <!-- WebGL Fluid Background Canvas -->
+  <canvas id="fluid-canvas"></canvas>
+ 
   <div class="wrapper">
 
     <header class="profile-box">
-      <img class="site-logo" src="images/logo.svg" alt="Nima Yadollahi logo" width="84" height="84">
       <div class="profile-title">
         <div class="avatar-wrapper">
-          <img src="contents/profile.jpg" width="5733" height="4300" alt="Nima Yadollahi" class="profile-pic">
+          <img src="contents/%20profile.jpg" onerror="this.onerror=null;this.src='contents/profile.jpg';" alt="Nima Yadollahi" class="profile-pic">
         </div>
         <h1>Nima Yadollahi</h1>
       </div>
@@ -30,7 +29,7 @@
 
       <p class="view">
         <a href="https://github.com/nimayadollahi" class="github-link">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 5-6 7 6 7m8-14 6 7-6 7M14 3l-4 18"/></svg>
+          <i class="fa-brands fa-github"></i>
           <span>
             View My GitHub Profile
             <small>nimayadollahi</small>
@@ -41,25 +40,25 @@
       <ul class="contact-links">
         <li class="link-email">
           <a href="mailto:yadollahinima83@gmail.com">
-            <svg class="bg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+            <i class="fa-solid fa-envelope bg-icon"></i>
             Email <strong>me</strong>
           </a>
         </li>
         <li class="link-scholar">
           <a href="https://scholar.google.com/citations?user=YOUR_USER_ID" target="_blank" rel="noopener noreferrer">
-            <svg class="bg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6c4 3 8 3 12 0v-6m4-2v7"/></svg>
+            <i class="fa-solid fa-graduation-cap bg-icon"></i>
             Google <strong>Scholar</strong>
           </a>
         </li>
         <li class="link-linkedin">
           <a href="https://www.linkedin.com/in/nima-yadollahi-669893279" target="_blank" rel="noopener noreferrer">
-            <svg class="bg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7m0-10v.1m4 10v-7m0 3a3 3 0 0 1 6 0v4"/></svg>
+            <i class="fa-brands fa-linkedin bg-icon"></i>
             LinkedIn <strong>profile</strong>
           </a>
         </li>
         <li class="link-cv">
           <a href="contents/CV.pdf" target="_blank" rel="noopener noreferrer">
-            <svg class="bg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H5v20h14V7l-5-5Zm0 0v5h5M8 12h8m-8 4h8"/></svg>
+            <i class="fa-solid fa-file-pdf bg-icon"></i>
             Download <strong>CV</strong>
           </a>
         </li>
@@ -67,12 +66,11 @@
     </header>
 
     <section>
-      <div class="science-masthead" aria-hidden="true"><img src="images/science-masthead.png" alt="" width="2172" height="724" fetchpriority="high"></div>
       <h1>Who am I?</h1>
 
-      <p>
-        I'm an M.Sc. student in Optics &amp; Laser at Amirkabir University of Technology (Tehran Polytechnic),
-        where I also received my B.Sc. in Physics and built a foundation in quantum computing and classical machine learning.
+      <p> 
+        I'm an M.Sc. student in Optics &amp; Laser at Amirkabir University of Technology (Tehran Polytechnic), 
+        where I also received my B.Sc. in Physics and built a foundation in quantum computing and classical machine learning. 
         My research currently focuses on quantum machine learning and physics-informed neural networks.
       </p>
 
@@ -84,19 +82,19 @@
         <li>AI for Physics and Experimental Data</li>
       </ul>
 
-      <h2 class="illustrated-heading"><img src="images/quantum-mark.svg" alt="" aria-hidden="true" width="72" height="72">Research experience</h2>
+      <h2>Research experience</h2>
 
       <div class="cv-item">
         <div class="cv-header">
           <strong>Quantum Boltzmann Machines</strong>
         </div>
           <p>
-          For the past year, I have been researching generative quantum machine learning models at
-          <a href="https://qucal.aut.ac.ir/" target="_blank" rel="noopener noreferrer">QuCal</a>
-          under the supervision of
-          <a href="https://scholar.google.com/citations?hl=en&user=jBCvDdQAAAAJ" target="_blank" rel="noopener noreferrer">Prof. Negar Ashari Astani</a>,
-          with a particular focus on Quantum Boltzmann Machines (QBM). We implemented several QBM
-          training pipelines and surrogate modeling tools to circumvent expensive quantum derivatives,
+          For the past year, I have been researching generative quantum machine learning models at 
+          <a href="https://qucal.aut.ac.ir/" target="_blank" rel="noopener noreferrer">QuCal</a> 
+          under the supervision of 
+          <a href="https://scholar.google.com/citations?hl=en&user=jBCvDdQAAAAJ" target="_blank" rel="noopener noreferrer">Prof. Negar Ashari Astani</a>, 
+          with a particular focus on Quantum Boltzmann Machines (QBM). We implemented several QBM 
+          training pipelines and surrogate modeling tools to circumvent expensive quantum derivatives, 
           which are caused by the non-commutative nature of quantum mechanics.
           </p>
       </div>
@@ -106,9 +104,9 @@
           <strong>Physics-Aware Neural Networks for Laser-Induced Fluorescence</strong>
         </div>
         <p>
-          Developed a machine learning framework for rapid detection and quantification of hazelnut oil adulteration (0&ndash;30%)
-          using laser-induced fluorescence (LIF) spectra. Designed a compact 1D residual CNN (32K parameters) across eight spectral
-          representations, followed by RBF-kernel SVM/SVR models. Achieved 100.00% excitation-laser, 98.08% adulterant-type, and 91.03%
+          Developed a machine learning framework for rapid detection and quantification of hazelnut oil adulteration (0&ndash;30%) 
+          using laser-induced fluorescence (LIF) spectra. Designed a compact 1D residual CNN (32K parameters) across eight spectral 
+          representations, followed by RBF-kernel SVM/SVR models. Achieved 100.00% excitation-laser, 98.08% adulterant-type, and 91.03% 
           discrete-concentration accuracy, with continuous quantification reaching <em>MAE</em> = 0.948 pp<br>
           and <em>R</em><sup>2</sup> = 0.958 on the held-out test set.
         </p>
@@ -130,8 +128,8 @@
           </div>
         </li>
       </ul>
-
-      <h2 class="illustrated-heading"><img src="images/books-mark.svg" alt="" aria-hidden="true" width="72" height="72">Teaching experience</h2>
+    
+      <h2>Teaching experience</h2>
       <ul>
         <li>Quantum Machine Learning (Fall Semester of 2026)</li>
         <li>Optics (Winter Semester of 2025)</li>
@@ -155,6 +153,170 @@
 
   </div>
 
-  <script src="javascripts/site.js" defer></script>
+  <script src="javascripts/scale.fix.js"></script>
+
+  <!-- Custom WebGL Faint & Slow Glowing Green Fluid Simulation -->
+  <script>
+    const canvas = document.getElementById('fluid-canvas');
+    const gl = canvas.getContext('webgl');
+
+    function resize() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      gl.viewport(0, 0, canvas.width, canvas.height);
+    }
+    window.addEventListener('resize', resize);
+    resize();
+
+    const vsSource = `
+      attribute vec2 position;
+      void main() {
+        gl_Position = vec4(position, 0.0, 1.0);
+      }
+    `;
+
+    const fsSource = `
+      precision highp float;
+      uniform vec2 u_resolution;
+      uniform float u_time;
+      uniform vec2 u_mouse;
+      uniform vec2 u_trail[12];
+
+      vec3 mod289(vec3 x) { return x - floor(x * (1.0 / 289.0)) * 289.0; }
+      vec2 mod289(vec2 x) { return x - floor(x * (1.0 / 289.0)) * 289.0; }
+      vec3 permute(vec3 x) { return mod289(((x*34.0)+1.0)*x); }
+
+      float snoise(vec2 v) {
+        const vec4 C = vec4(0.211324865405187, 0.366025403784439, -0.577350269189626, 0.024390243902439);
+        vec2 i  = floor(v + dot(v, C.yy));
+        vec2 x0 = v - i + dot(i, C.xx);
+        vec2 i1 = (x0.x > x0.y) ? vec2(1.0, 0.0) : vec2(0.0, 1.0);
+        vec4 x12 = x0.xyxy + C.xxzz;
+        x12.xy -= i1;
+        i = mod289(i);
+        vec3 p = permute(permute(i.y + vec3(0.0, i1.y, 1.0)) + i.x + vec3(0.0, i1.x, 1.0));
+        vec3 m = max(0.5 - vec3(dot(x0,x0), dot(x12.xy,x12.xy), dot(x12.zw,x12.zw)), 0.0);
+        m = m*m;
+        m = m*m;
+        vec3 x = 2.0 * fract(p * C.www) - 1.0;
+        vec3 h = abs(x) - 0.5;
+        vec3 ox = floor(x + 0.5);
+        vec3 a0 = x - ox;
+        m *= 1.79284291400159 - 0.85373472095314 * (a0*a0 + h*h);
+        vec3 g;
+        g.x  = a0.x  * x0.x  + h.x  * x0.y;
+        g.yz = a0.yz * x12.xz + h.yz * x12.yw;
+        return 130.0 * dot(m, g);
+      }
+
+      void main() {
+        vec2 st = gl_FragCoord.xy / u_resolution.xy;
+        vec2 aspect = vec2(u_resolution.x / u_resolution.y, 1.0);
+        vec2 p = st * aspect;
+
+        float mouseGlow = 0.0;
+        vec2 warp = vec2(0.0);
+        for (int i = 0; i < 12; i++) {
+          vec2 mp = u_trail[i] * aspect;
+          vec2 diff = p - mp;
+          float dist = length(diff);
+          float strength = float(12 - i) / 12.0;
+          float splat = exp(-dist * dist * 22.0) * strength;
+          mouseGlow += splat * 0.25;
+          warp += normalize(diff + 0.0001) * splat * 0.05;
+        }
+
+        vec2 fluidCoord = p * 1.2 - warp;
+        float t = u_time * 0.055; 
+
+        vec2 q = vec2(
+          snoise(fluidCoord + vec2(0.0, t)),
+          snoise(fluidCoord + vec2(4.2, 0.8 - t))
+        );
+
+        vec2 r = vec2(
+          snoise(fluidCoord + 1.5 * q + vec2(1.2, 5.2 + t * 0.8)),
+          snoise(fluidCoord + 1.5 * q + vec2(4.3, 1.8 - t * 0.7))
+        );
+
+        float f = snoise(fluidCoord + 1.2 * r);
+
+        vec3 black = vec3(0.0, 0.0, 0.0);
+        vec3 faintEmerald = vec3(0.0, 0.08, 0.03);
+        vec3 softGreen = vec3(0.02, 0.35, 0.14);
+
+        float fluidIntensity = clamp((f * 0.45 + 0.15), 0.0, 1.0);
+        vec3 color = mix(black, faintEmerald, smoothstep(0.0, 0.4, fluidIntensity));
+        color = mix(color, softGreen, smoothstep(0.3, 0.8, fluidIntensity + mouseGlow * 0.4));
+
+        gl_FragColor = vec4(color, 1.0);
+      }
+    `;
+
+    function compileShader(type, source) {
+      const shader = gl.createShader(type);
+      gl.shaderSource(shader, source);
+      gl.compileShader(shader);
+      return shader;
+    }
+
+    const program = gl.createProgram();
+    gl.attachShader(program, compileShader(gl.VERTEX_SHADER, vsSource));
+    gl.attachShader(program, compileShader(gl.FRAGMENT_SHADER, fsSource));
+    gl.linkProgram(program);
+    gl.useProgram(program);
+
+    const buffer = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+    gl.bufferData(
+      gl.ARRAY_BUFFER,
+      new Float32Array([-1, -1, 1, -1, -1, 1, -1, 1, 1, -1, 1, 1]),
+      gl.STATIC_DRAW
+    );
+
+    const posAttrib = gl.getAttribLocation(program, 'position');
+    gl.enableVertexAttribArray(posAttrib);
+    gl.vertexAttribPointer(posAttrib, 2, gl.FLOAT, false, 0, 0);
+
+    const uRes = gl.getUniformLocation(program, 'u_resolution');
+    const uTime = gl.getUniformLocation(program, 'u_time');
+
+    const trailLength = 12;
+    const trail = Array.from({ length: trailLength }, () => ({ x: 0.5, y: 0.5 }));
+    let targetMouse = { x: 0.5, y: 0.5 };
+
+    window.addEventListener('mousemove', (e) => {
+      targetMouse.x = e.clientX / window.innerWidth;
+      targetMouse.y = 1.0 - (e.clientY / window.innerHeight);
+    });
+
+    window.addEventListener('touchmove', (e) => {
+      if (e.touches.length > 0) {
+        targetMouse.x = e.touches[0].clientX / window.innerWidth;
+        targetMouse.y = 1.0 - (e.touches[0].clientY / window.innerHeight);
+      }
+    });
+
+    function render(time) {
+      trail[0].x += (targetMouse.x - trail[0].x) * 0.08;
+      trail[0].y += (targetMouse.y - trail[0].y) * 0.08;
+      for (let i = trailLength - 1; i > 0; i--) {
+        trail[i].x += (trail[i - 1].x - trail[i].x) * 0.15;
+        trail[i].y += (trail[i - 1].y - trail[i].y) * 0.15;
+      }
+
+      gl.uniform2f(uRes, canvas.width, canvas.height);
+      gl.uniform1f(uTime, time * 0.001);
+
+      for (let i = 0; i < trailLength; i++) {
+        const loc = gl.getUniformLocation(program, `u_trail[${i}]`);
+        gl.uniform2f(loc, trail[i].x, trail[i].y);
+      }
+
+      gl.drawArrays(gl.TRIANGLES, 0, 6);
+      requestAnimationFrame(render);
+    }
+    requestAnimationFrame(render);
+  </script>
 </body>
 </html>

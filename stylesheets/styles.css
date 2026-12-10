@@ -1,142 +1,406 @@
-:root {
-  --paper: #ffffff;
-  --ink: #243b3c;
-  --muted: #647777;
-  --accent: #267c77;
-  --lavender: #7c6aa5;
-  --line: #dce8e4;
-  --serif: 'Lora', Georgia, serif;
-  --body: 'DM Sans', system-ui, sans-serif;
-  --hand: 'Patrick Hand', cursive;
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Patrick+Hand&family=Lora:wght@500;600&display=swap');
+
 body {
+  background-color: #000000;
+  padding: 50px;
   margin: 0;
-  padding: 64px 32px 28px;
-  background: #f9fbf9;
-  color: var(--ink);
-  font: 17px/1.8 var(--body);
-  -webkit-font-smoothing: antialiased;
+  font: 14px/1.6 "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #3b3b3b;
+  font-weight: 400;
 }
-.ambient-background {
+
+/* Fullscreen WebGL Fluid Canvas */
+#fluid-canvas {
   position: fixed;
-  inset: 0;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
   z-index: -1;
   pointer-events: none;
-  background:
-    radial-gradient(ellipse at var(--glow-x, 8%) var(--glow-y, 20%), #d9eee687, transparent 42%),
-    radial-gradient(ellipse at 94% 90%, #e8e2f76b, transparent 43%);
 }
+
+h1, h2, h3, h4, h5, h6 {
+  color: #111;
+  margin: 0 0 18px;
+}
+
+p, ul, ol, table, pre, dl {
+  margin: 0 0 20px;
+}
+
+h1, h2, h3 {
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+h2 {
+  color: #1a2e22;
+  font-weight: 600;
+}
+
+h3, h4, h5, h6 {
+  color: #264232;
+  font-weight: 500;
+}
+
+a {
+  color: #059669;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  color: #047857;
+  text-decoration: underline;
+}
+
+a small {
+  font-size: 11px;
+  color: #666;
+  margin-top: -0.3em;
+  display: block;
+}
+
+a:hover small {
+  color: #666;
+}
+
 .wrapper {
-  display: grid;
-  grid-template-columns: 270px minmax(0, 760px);
-  gap: 30px 64px;
-  max-width: 1120px;
+  width: 1000px;
   margin: 0 auto;
-  align-items: start;
+  position: relative;
+  z-index: 1;
 }
-a { color: var(--accent); text-decoration: none; text-underline-offset: 4px; }
-a:hover { text-decoration: underline; }
-a:focus-visible { outline: 3px solid #a4d1ca; outline-offset: 5px; border-radius: 3px; }
-img { max-width: 100%; }
-h1, h2, h3 { color: var(--ink); line-height: 1.25; }
-p, ul { margin: 0 0 25px; }
-strong { font-weight: 600; }
-.profile-box { position: sticky; top: 35px; text-align: center; }
-.site-logo { display: block; margin: 0 auto 24px; width: 76px; height: 76px; }
+
+blockquote {
+  border-left: 2px solid #10b981;
+  margin: 0;
+  padding: 0 0 0 20px;
+  font-style: italic;
+}
+
+code, pre {
+  font-family: Monaco, Bitstream Vera Sans Mono, Lucida Console, Terminal, Consolas, Liberation Mono, DejaVu Sans Mono, Courier New, monospace;
+  color: #333;
+}
+
+pre {
+  padding: 8px 15px;
+  background: #f8f8f8;
+  border-radius: 5px;
+  border: 1px solid #e5e5e5;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+  padding: 5px 10px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+dt, th {
+  color: #444;
+  font-weight: 500;
+}
+
+img {
+  max-width: 100%;
+}
+
+strong {
+  color: #111;
+  font-weight: 600;
+}
+
+small {
+  font-size: 11px;
+}
+
+hr {
+  border: 0;
+  background: #e5e5e5;
+  height: 1px;
+  margin: 0 0 20px;
+}
+
+/* =========================================
+   FROSTED GLASS BOXES (Header, Section, Footer)
+   ========================================= */
+header.profile-box,
+section,
+footer {
+  box-sizing: border-box;
+  background-color: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45), 0 0 15px rgba(16, 185, 129, 0.12);
+}
+
+/* =========================================
+   LEFT SIDEBAR HEADER & AVATAR
+   ========================================= */
+header.profile-box {
+  width: 285px;
+  float: left;
+  position: fixed;
+  padding: 22px 20px;
+  -webkit-font-smoothing: subpixel-antialiased;
+}
+
+.profile-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.profile-title h1 {
+  margin: 0;
+  font-size: 21px;
+  line-height: 1.2;
+}
+
 .avatar-wrapper {
-  width: 176px;
-  height: 176px;
-  padding: 7px;
-  margin: 0 auto 24px;
-  border: 1px solid #a4c4bd;
-  border-radius: 49% 51% 48% 52%;
-  transform: rotate(-4deg);
-  background: #fff;
-  box-shadow: 0 12px 35px #2849420c;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #10b981;
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.25);
+  flex-shrink: 0;
 }
+
 .profile-pic {
-  width: 100%; height: 100%; display: block;
-  object-fit: cover; object-position: 52% 28%;
-  border-radius: 50%; transform: rotate(4deg);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 52% 28%;
+  transform: scale(2.2);
+  transform-origin: 52% 28%;
+  display: block;
 }
-.profile-title h1 { font: 600 28px/1.25 var(--serif); letter-spacing: -.04em; margin: 0 0 14px; }
-.affiliation-text { font-size: 15px; line-height: 1.6; color: var(--muted); margin: 0 12px 23px; }
-.github-link { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; line-height: 1.55; text-align: left; }
-.github-link svg { width: 24px; height: 24px; flex: 0 0 24px; }
-.github-link small { display: block; font-size: 13px; color: var(--muted); }
-.contact-links { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; list-style: none; margin: 0; padding: 0; }
-.contact-links a {
-  display: block; position: relative; padding: 11px 8px;
-  border: 1px solid var(--line); border-radius: 9px;
-  background: #ffffffb5; font-size: 13px; line-height: 1.4;
-  color: var(--muted); transition: background .2s, border-color .2s, transform .2s;
+
+header p.affiliation-text {
+  font-size: 13px;
+  line-height: 1.4;
+  color: #4b5563;
+  margin-bottom: 16px;
 }
-.contact-links a:hover { background: #fff; border-color: #9fcac3; transform: translateY(-2px); text-decoration: none; }
-.contact-links strong { display: block; font-size: 15px; color: var(--ink); }
-.contact-links .bg-icon { display: block; color: var(--accent); width: 20px; height: 20px; margin: 0 auto 6px; }
-section { min-width: 0; background: var(--paper); padding: 24px 44px 42px; border: 1px solid #e2ebe6; border-radius: 16px; box-shadow: 0 18px 70px #23473b06; }
-.science-masthead { margin: -10px -20px 24px; min-height: 150px; display: flex; align-items: center; justify-content: center; }
-.science-masthead img { display: block; width: 100%; height: auto; max-height: 260px; object-fit: contain; }
-section > h1 { font: 400 48px/1.2 var(--hand); margin: 0 0 20px; letter-spacing: -.02em; }
-section > h1::after { content: ''; display: block; width: 65px; height: 3px; margin-top: 13px; background: #b7d7cf; border-radius: 100%; transform: rotate(-3deg); }
-section > h2 { font: 400 36px/1.25 var(--hand); margin: 46px 0 22px; padding-top: 28px; border-top: 1px solid var(--line); }
-section > h3 { font: 400 27px/1.3 var(--hand); margin: 30px 0 14px; color: var(--accent); }
-section > ul { padding-left: 23px; }
-section > ul > li { margin-bottom: 8px; padding-left: 4px; }
-section > ul > li::marker { color: #659d91; }
-.illustrated-heading { display: flex; align-items: center; gap: 17px; }
-.illustrated-heading img { flex: 0 0 62px; width: 62px; height: 62px; }
-.cv-item { position: relative; margin-bottom: 28px; padding-left: 20px; border-left: 2px solid #dcece5; }
-.cv-item:nth-of-type(3) { border-color: #e4def0; }
-.cv-header { font-size: 18px; line-height: 1.5; margin-bottom: 12px; }
-.cv-header strong { font-family: var(--serif); font-weight: 500; }
-.cv-item p { margin-bottom: 0; }
-.publication-item { list-style: none; padding: 20px!important; margin-left: -23px; background: #f6f9f7; border: 1px solid #e2ebe6; border-radius: 10px; }
-.pub-thumb { display: block; width: 100%; height: auto; margin: 0 0 20px; border-radius: 5px; background: white; }
-.pub-text { font-size: 15px; line-height: 1.8; }
-.pub-text strong { display: inline-block; font-family: var(--serif); font-size: 17px; line-height: 1.55; margin-bottom: 9px; }
-footer { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 23px; display: flex; justify-content: space-between; color: var(--muted); font-size: 14px; }
-footer p { margin: 0; }
-footer small { font-size: 13px; }
-@media (max-width: 1000px) {
-  body { padding: 32px 22px 24px; }
-  .wrapper { grid-template-columns: 230px minmax(0, 1fr); gap: 30px; }
-  section { padding: 20px 28px 32px; }
-  .profile-title h1 { font-size: 25px; }
+
+header p.view a.github-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 12px;
+  background: #f8fafc;
+  border: 1px solid #d1fae5;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.2s ease;
 }
-@media (max-width: 760px) {
-  body { padding: 24px 18px; font-size: 16px; }
-  .wrapper { grid-template-columns: 1fr; gap: 28px; max-width: 630px; }
-  .profile-box { position: static; max-width: 390px; margin: 0 auto; }
-  .site-logo { width: 62px; height: 62px; margin-bottom: 19px; }
-  .avatar-wrapper { width: 142px; height: 142px; margin-bottom: 18px; }
-  .profile-title h1 { font-size: 28px; }
-  .affiliation-text { max-width: 300px; margin: 0 auto 18px; }
-  .view { margin-bottom: 20px; }
-  .contact-links { grid-template-columns: repeat(4, 1fr); gap: 7px; }
-  .contact-links a { padding: 11px 8px; font-size: 12px; }
-  .contact-links strong { font-size: 13px; }
-  section { padding: 18px 25px 30px; }
-  .science-masthead { margin: -5px -12px 18px; min-height: 0; }
-  section > h1 { font-size: 42px; }
-  section > h2 { font-size: 32px; margin-top: 35px; padding-top: 25px; }
-  .illustrated-heading { gap: 10px; }
-  .illustrated-heading img { flex-basis: 48px; width: 48px; height: 48px; }
-  .cv-item { padding-left: 14px; }
-  footer { display: block; text-align: center; }
+
+header p.view a.github-link:hover {
+  background: #ecfdf5;
+  border-color: #10b981;
 }
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  * { transition: none!important; }
+
+header p.view a.github-link i {
+  font-size: 24px;
+  color: #111827;
 }
+
+header ul.contact-links {
+  list-style: none;
+  height: 44px;
+  padding: 0;
+  margin: 0;
+  background: #f4f4f4;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  width: 100%;
+  display: flex;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+header ul.contact-links li {
+  width: 25%;
+  height: 44px;
+  border-right: 1px solid #e0e0e0;
+  position: relative;
+}
+
+/* Color styling for the Google Scholar watermark icon */
+header ul.contact-links .link-scholar .bg-icon {
+  color: #4285f4; /* Google Blue */
+}
+
+header ul.contact-links li:last-child {
+  border-right: none;
+}
+
+header ul.contact-links a {
+  line-height: 1.1;
+  font-size: 11px;
+  color: #666;
+  display: block;
+  text-align: center;
+  padding-top: 7px;
+  height: 37px;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+header ul.contact-links a strong {
+  font-size: 13px;
+  display: block;
+  color: #111;
+  margin-top: 1px;
+}
+
+header ul.contact-links a:hover {
+  background-color: rgba(16, 185, 129, 0.08);
+  color: #333;
+}
+
+header ul.contact-links .bg-icon {
+  position: absolute;
+  right: 4px;
+  bottom: -4px;
+  font-size: 32px;
+  opacity: 0.15;
+  z-index: -1;
+  pointer-events: none;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+header ul.contact-links .link-email .bg-icon {
+  color: #ea4335;
+}
+
+header ul.contact-links .link-linkedin .bg-icon {
+  color: #0a66c2;
+}
+
+header ul.contact-links .link-cv .bg-icon {
+  color: #059669;
+}
+
+header ul.contact-links a:hover .bg-icon {
+  opacity: 0.28;
+  transform: scale(1.1) rotate(-5deg);
+}
+
+/* =========================================
+   MAIN RIGHT CONTENT SECTION BOX
+   ========================================= */
+section {
+  width: 680px;
+  float: right;
+  padding: 32px 36px;
+  margin-bottom: 50px;
+}
+
+section > *:last-child {
+  margin-bottom: 0;
+}
+
+section h2 {
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 6px;
+  margin-top: 28px;
+}
+
+/* =========================================
+   FOOTER BOX
+   ========================================= */
+footer {
+  width: 285px;
+  float: left;
+  position: fixed;
+  bottom: 40px;
+  padding: 12px 18px;
+  -webkit-font-smoothing: subpixel-antialiased;
+}
+
+footer p {
+  margin-bottom: 4px;
+}
+
+footer p:last-child {
+  margin-bottom: 0;
+}
+
+/* =========================================
+   RESPONSIVE MEDIA QUERIES
+   ========================================= */
+@media print, screen and (max-width: 960px) {
+  div.wrapper {
+    width: auto;
+    margin: 0;
+  }
+
+  header.profile-box,
+  section,
+  footer {
+    float: none;
+    position: static;
+    width: auto;
+    margin-bottom: 20px;
+  }
+
+  section {
+    padding: 24px 22px;
+  }
+}
+
+@media print, screen and (max-width: 480px) {
+  body {
+    padding: 15px;
+  }
+}
+
 @media print {
-  body { padding: 0; background: #fff; color: #000; font-size: 11pt; }
-  .ambient-background, .science-masthead, .site-logo { display: none; }
-  .wrapper { display: block; }
-  .profile-box { position: static; }
-  .contact-links { max-width: 400px; margin: 0 auto 25px; }
-  section { border: none; box-shadow: none; }
-  .cv-item, .publication-item { break-inside: avoid; }
+  body {
+    padding: 0.4in;
+    font-size: 12pt;
+    color: #444;
+    background: #fff;
+  }
+  #fluid-canvas {
+    display: none;
+  }
+}
+
+.publication-item {
+  list-style: none;
+}
+
+.pub-thumb {
+  width: 600px; /* Increase or decrease this value as needed */
+  height: auto; /* Ensures the image doesn't stretch and maintains its original proportions */
+}
+
+/* Typography only; all original layout and styling are retained. */
+h1, h2, h3 {
+  font-family: "Patrick Hand", cursive;
+}
+
+.profile-title h1, .cv-header strong, .pub-text strong {
+  font-family: "Lora", Georgia, serif;
 }
