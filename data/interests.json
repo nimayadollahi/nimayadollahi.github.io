@@ -1,0 +1,1751 @@
+{
+  "letterboxdProfile": "https://letterboxd.com/nim4ngel/",
+  "goodreadsProfile": "https://www.goodreads.com/user/show/191626893-nima",
+  "spotifyProfile": "https://open.spotify.com/user/31ek5vyitjol4yjngmbzw47l3aaq",
+  "spotifyPlaylist": "https://open.spotify.com/playlist/4pRcwFOXpkTnWTewVbxyuf",
+  "films": [
+    {
+      "title": "(500) Days of Summer",
+      "subtitle": "2009",
+      "url": "https://boxd.it/1EmM",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "...And Justice for All",
+      "subtitle": "1979",
+      "url": "https://boxd.it/1IFI",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "21 Grams",
+      "subtitle": "2003",
+      "url": "https://boxd.it/2ajK",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "28 Days Later",
+      "subtitle": "2002",
+      "url": "https://boxd.it/2aXU",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "28 Weeks Later",
+      "subtitle": "2007",
+      "url": "https://boxd.it/28Bi",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "9",
+      "subtitle": "2009",
+      "url": "https://boxd.it/1Scm",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "A Beautiful Mind",
+      "subtitle": "2001",
+      "url": "https://boxd.it/2amk",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "A Heart in Winter",
+      "subtitle": "1992",
+      "url": "https://boxd.it/Ja0",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "A Love Song for Bobby Long",
+      "subtitle": "2004",
+      "url": "https://boxd.it/1XrG",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2.5"
+    },
+    {
+      "title": "A Prayer Before Dawn",
+      "subtitle": "2017",
+      "url": "https://boxd.it/fZ9i",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "A Separation",
+      "subtitle": "2011",
+      "url": "https://boxd.it/gvo",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "A Short Film About Killing",
+      "subtitle": "1988",
+      "url": "https://boxd.it/1VtK",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "A Short Film About Love",
+      "subtitle": "1988",
+      "url": "https://boxd.it/1jXC",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "A Summer's Tale",
+      "subtitle": "1996",
+      "url": "https://boxd.it/183e",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "A Woman Under the Influence",
+      "subtitle": "1974",
+      "url": "https://boxd.it/1myg",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2"
+    },
+    {
+      "title": "About Elly",
+      "subtitle": "2009",
+      "url": "https://boxd.it/18Ry",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "All About Lily Chou-Chou",
+      "subtitle": "2001",
+      "url": "https://boxd.it/1JP0",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Amélie",
+      "subtitle": "2001",
+      "url": "https://boxd.it/2aUc",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "Barbie",
+      "subtitle": "2023",
+      "url": "https://boxd.it/bCLK",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2"
+    },
+    {
+      "title": "Beautiful Boy",
+      "subtitle": "2018",
+      "url": "https://boxd.it/g76Q",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "Before Midnight",
+      "subtitle": "2013",
+      "url": "https://boxd.it/4ive",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Before Sunrise",
+      "subtitle": "1995",
+      "url": "https://boxd.it/2bcU",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "Before Sunset",
+      "subtitle": "2004",
+      "url": "https://boxd.it/2bcg",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Belladonna of Sadness",
+      "subtitle": "1973",
+      "url": "https://boxd.it/2q",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Black Swan",
+      "subtitle": "2010",
+      "url": "https://boxd.it/Sw0",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Blue Valentine",
+      "subtitle": "2010",
+      "url": "https://boxd.it/MxG",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "Bones and All",
+      "subtitle": "2022",
+      "url": "https://boxd.it/tLd4",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "Breathless",
+      "subtitle": "1960",
+      "url": "https://boxd.it/2aIK",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "Brokeback Mountain",
+      "subtitle": "2005",
+      "url": "https://boxd.it/2b2q",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "Buffalo '66",
+      "subtitle": "1998",
+      "url": "https://boxd.it/1YC6",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Caché",
+      "subtitle": "2005",
+      "url": "https://boxd.it/2amY",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Cape Fear",
+      "subtitle": "1991",
+      "url": "https://boxd.it/28vu",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Chungking Express",
+      "subtitle": "1994",
+      "url": "https://boxd.it/1UDa",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "City of God",
+      "subtitle": "2002",
+      "url": "https://boxd.it/2a2a",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "Climax",
+      "subtitle": "2018",
+      "url": "https://boxd.it/ikvo",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "Contempt",
+      "subtitle": "1963",
+      "url": "https://boxd.it/2aJe",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "Corpse Bride",
+      "subtitle": "2005",
+      "url": "https://boxd.it/24WQ",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Dallas Buyers Club",
+      "subtitle": "2013",
+      "url": "https://boxd.it/4O8G",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "Dancer in the Dark",
+      "subtitle": "2000",
+      "url": "https://boxd.it/71E",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "Dead Poets Society",
+      "subtitle": "1989",
+      "url": "https://boxd.it/2aSg",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Death Proof",
+      "subtitle": "2007",
+      "url": "https://boxd.it/27GG",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "Deep Breath",
+      "subtitle": "2003",
+      "url": "https://boxd.it/9L2g",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "Demolition",
+      "subtitle": "2015",
+      "url": "https://boxd.it/9GuY",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "Destricted",
+      "subtitle": "2006",
+      "url": "https://boxd.it/6eGG",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "1"
+    },
+    {
+      "title": "Die My Love",
+      "subtitle": "2025",
+      "url": "https://boxd.it/D5cI",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2.5"
+    },
+    {
+      "title": "Dog Day Afternoon",
+      "subtitle": "1975",
+      "url": "https://boxd.it/29bg",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Don't Look Up",
+      "subtitle": "2021",
+      "url": "https://boxd.it/o0Hc",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "1.5"
+    },
+    {
+      "title": "Enter the Void",
+      "subtitle": "2009",
+      "url": "https://boxd.it/1dy2",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Eternal Sunshine of the Spotless Mind",
+      "subtitle": "2004",
+      "url": "https://boxd.it/6YK",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "Eyes Wide Shut",
+      "subtitle": "1999",
+      "url": "https://boxd.it/2axs",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "Face/Off",
+      "subtitle": "1997",
+      "url": "https://boxd.it/29I0",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "Fantastic Mr. Fox",
+      "subtitle": "2009",
+      "url": "https://boxd.it/1WyQ",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "Finding Dory",
+      "subtitle": "2016",
+      "url": "https://boxd.it/4aAA",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "Finding Nemo",
+      "subtitle": "2003",
+      "url": "https://boxd.it/72i",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "Finding Neverland",
+      "subtitle": "2004",
+      "url": "https://boxd.it/29pW",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "First Blood",
+      "subtitle": "1982",
+      "url": "https://boxd.it/28U0",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Five Feet Apart",
+      "subtitle": "2019",
+      "url": "https://boxd.it/jaAK",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "Flushed Away",
+      "subtitle": "2006",
+      "url": "https://boxd.it/1Tpm",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2.5"
+    },
+    {
+      "title": "Frankie and Johnny",
+      "subtitle": "1991",
+      "url": "https://boxd.it/250S",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "Friends with Benefits",
+      "subtitle": "2011",
+      "url": "https://boxd.it/DoK",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "Gia",
+      "subtitle": "1998",
+      "url": "https://boxd.it/1NUo",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Girl, Interrupted",
+      "subtitle": "1999",
+      "url": "https://boxd.it/25ds",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "Gone Girl",
+      "subtitle": "2014",
+      "url": "https://boxd.it/6hQu",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Good Will Hunting",
+      "subtitle": "1997",
+      "url": "https://boxd.it/2ahY",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "Grave of the Fireflies",
+      "subtitle": "1988",
+      "url": "https://boxd.it/1RUM",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "Heat",
+      "subtitle": "1995",
+      "url": "https://boxd.it/2bg8",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Here Without Me",
+      "subtitle": "2011",
+      "url": "https://boxd.it/7sz2",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "I Stand Alone",
+      "subtitle": "1998",
+      "url": "https://boxd.it/28Au",
+      "groups": [
+        "Watchlist"
+      ]
+    },
+    {
+      "title": "Infinity Pool",
+      "subtitle": "2023",
+      "url": "https://boxd.it/oPSK",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2.5"
+    },
+    {
+      "title": "Interstellar",
+      "subtitle": "2014",
+      "url": "https://boxd.it/4VZ8",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2.5"
+    },
+    {
+      "title": "Into the Wild",
+      "subtitle": "2007",
+      "url": "https://boxd.it/22m2",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "Irreversible",
+      "subtitle": "2002",
+      "url": "https://boxd.it/29as",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "Isle of Dogs",
+      "subtitle": "2018",
+      "url": "https://boxd.it/dZrW",
+      "groups": [
+        "Watchlist"
+      ]
+    },
+    {
+      "title": "Jennifer's Body",
+      "subtitle": "2009",
+      "url": "https://boxd.it/1Efw",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2.5"
+    },
+    {
+      "title": "Johnny 316",
+      "subtitle": "1998",
+      "url": "https://boxd.it/69xY",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "Kill Bill: The Whole Bloody Affair",
+      "subtitle": "2004",
+      "url": "https://boxd.it/eCrQ",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "Kill Bill: Vol. 1",
+      "subtitle": "2003",
+      "url": "https://boxd.it/70w",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "Kill Bill: Vol. 2",
+      "subtitle": "2004",
+      "url": "https://boxd.it/2au4",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "La Haine",
+      "subtitle": "1995",
+      "url": "https://boxd.it/2as8",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "La La Land",
+      "subtitle": "2016",
+      "url": "https://boxd.it/a5fa",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "Lost in Translation",
+      "subtitle": "2003",
+      "url": "https://boxd.it/2b0E",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "Love",
+      "subtitle": "2015",
+      "url": "https://boxd.it/9brE",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "Léon: The Professional",
+      "subtitle": "1994",
+      "url": "https://boxd.it/2b8S",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Manchester by the Sea",
+      "subtitle": "2016",
+      "url": "https://boxd.it/b2L0",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "Marriage Story",
+      "subtitle": "2019",
+      "url": "https://boxd.it/hJAw",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "Mary and Max",
+      "subtitle": "2009",
+      "url": "https://boxd.it/1y2m",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "Mauvais Sang",
+      "subtitle": "1986",
+      "url": "https://boxd.it/5c6",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "MaXXXine",
+      "subtitle": "2024",
+      "url": "https://boxd.it/CIM4",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "Memoir of a Snail",
+      "subtitle": "2024",
+      "url": "https://boxd.it/EgX8",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "Moneyball",
+      "subtitle": "2011",
+      "url": "https://boxd.it/glS",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2"
+    },
+    {
+      "title": "Natural Born Killers",
+      "subtitle": "1994",
+      "url": "https://boxd.it/2aNg",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Nightcrawler",
+      "subtitle": "2014",
+      "url": "https://boxd.it/780m",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "No Country for Old Men",
+      "subtitle": "2007",
+      "url": "https://boxd.it/21ew",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "Nosferatu",
+      "subtitle": "2024",
+      "url": "https://boxd.it/f5eG",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2.5"
+    },
+    {
+      "title": "Nuremberg",
+      "subtitle": "2025",
+      "url": "https://boxd.it/K6qU",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Obsession",
+      "subtitle": "2025",
+      "url": "https://boxd.it/PNqo",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2.5"
+    },
+    {
+      "title": "Oh, Hi!",
+      "subtitle": "2025",
+      "url": "https://boxd.it/PLns",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2.5"
+    },
+    {
+      "title": "Once Upon a Time... in Hollywood",
+      "subtitle": "2019",
+      "url": "https://boxd.it/gH0O",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2"
+    },
+    {
+      "title": "One Flew Over the Cuckoo's Nest",
+      "subtitle": "1975",
+      "url": "https://boxd.it/2aeA",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "Out of the Furnace",
+      "subtitle": "2013",
+      "url": "https://boxd.it/572i",
+      "groups": [
+        "Watchlist"
+      ]
+    },
+    {
+      "title": "Outcry",
+      "subtitle": "2025",
+      "url": "https://boxd.it/VTNq",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2"
+    },
+    {
+      "title": "Parasite",
+      "subtitle": "2019",
+      "url": "https://boxd.it/hTha",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "Paris, Texas",
+      "subtitle": "1984",
+      "url": "https://boxd.it/29Ts",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "Pearl",
+      "subtitle": "2022",
+      "url": "https://boxd.it/zPbe",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Poet of the Wastes",
+      "subtitle": "2005",
+      "url": "https://boxd.it/mMdU",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "Pulp Fiction",
+      "subtitle": "1994",
+      "url": "https://boxd.it/29Pq",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Rendezvous in Paris",
+      "subtitle": "1995",
+      "url": "https://boxd.it/2FaY",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "Requiem for a Dream",
+      "subtitle": "2000",
+      "url": "https://boxd.it/29VI",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "Revolutionary Road",
+      "subtitle": "2008",
+      "url": "https://boxd.it/24Le",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2"
+    },
+    {
+      "title": "Scarface",
+      "subtitle": "1983",
+      "url": "https://boxd.it/2b7g",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "Scent of a Woman",
+      "subtitle": "1992",
+      "url": "https://boxd.it/1YAu",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "Secretary",
+      "subtitle": "2002",
+      "url": "https://boxd.it/1URc",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "Serial Experiments Lain",
+      "subtitle": "1998",
+      "url": "https://boxd.it/hYQE",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "Serpico",
+      "subtitle": "1973",
+      "url": "https://boxd.it/1ZjE",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "Shutter Island",
+      "subtitle": "2010",
+      "url": "https://boxd.it/1U82",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "Silver Linings Playbook",
+      "subtitle": "2012",
+      "url": "https://boxd.it/2TTo",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Sodomites",
+      "subtitle": "1998",
+      "url": "https://boxd.it/2jOi",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "0.5"
+    },
+    {
+      "title": "Sound of Metal",
+      "subtitle": "2019",
+      "url": "https://boxd.it/i7Q4",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "Spirited Away",
+      "subtitle": "2001",
+      "url": "https://boxd.it/2b4m",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Springsteen: Deliver Me from Nowhere",
+      "subtitle": "2025",
+      "url": "https://boxd.it/KJG8",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2.5"
+    },
+    {
+      "title": "The Apartment",
+      "subtitle": "1996",
+      "url": "https://boxd.it/1RMe",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "The Assassination of Jesse James by the Coward Robert Ford",
+      "subtitle": "2007",
+      "url": "https://boxd.it/24dG",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "The Basketball Diaries",
+      "subtitle": "1995",
+      "url": "https://boxd.it/1WaO",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "The Beautiful Person",
+      "subtitle": "2008",
+      "url": "https://boxd.it/152W",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "The Brown Bunny",
+      "subtitle": "2003",
+      "url": "https://boxd.it/1RnI",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "The Dark Knight",
+      "subtitle": "2008",
+      "url": "https://boxd.it/2b0k",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "The Devil's Advocate",
+      "subtitle": "1997",
+      "url": "https://boxd.it/286k",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2.5"
+    },
+    {
+      "title": "The Double Life of Véronique",
+      "subtitle": "1991",
+      "url": "https://boxd.it/28va",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "The Dreamers",
+      "subtitle": "2003",
+      "url": "https://boxd.it/28X4",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2.5"
+    },
+    {
+      "title": "The Insider",
+      "subtitle": "1999",
+      "url": "https://boxd.it/1ZoE",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "The Intouchables",
+      "subtitle": "2011",
+      "url": "https://boxd.it/2FT0",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "The Lives of Others",
+      "subtitle": "2006",
+      "url": "https://boxd.it/2a4A",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "The Machinist",
+      "subtitle": "2004",
+      "url": "https://boxd.it/248c",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "The Matrix",
+      "subtitle": "1999",
+      "url": "https://boxd.it/2a1m",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "The Nightmare Before Christmas",
+      "subtitle": "1993",
+      "url": "https://boxd.it/1YzQ",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "The Notebook",
+      "subtitle": "2004",
+      "url": "https://boxd.it/1UNE",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "The Others",
+      "subtitle": "2001",
+      "url": "https://boxd.it/27Po",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "The Painting Pool",
+      "subtitle": "2013",
+      "url": "https://boxd.it/6rYo",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "The Panic in Needle Park",
+      "subtitle": "1971",
+      "url": "https://boxd.it/1rwu",
+      "groups": [
+        "Watched",
+        "Rated",
+        "Liked"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "The Pianist",
+      "subtitle": "2002",
+      "url": "https://boxd.it/2aqc",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "The Piano Teacher",
+      "subtitle": "2001",
+      "url": "https://boxd.it/2886",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3.5"
+    },
+    {
+      "title": "The Place Beyond the Pines",
+      "subtitle": "2012",
+      "url": "https://boxd.it/3mDu",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "The Revenant",
+      "subtitle": "2015",
+      "url": "https://boxd.it/8H5e",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "The Salesman",
+      "subtitle": "2016",
+      "url": "https://boxd.it/d2we",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2.5"
+    },
+    {
+      "title": "The Shining",
+      "subtitle": "1980",
+      "url": "https://boxd.it/29Nu",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "The Silence of the Lambs",
+      "subtitle": "1991",
+      "url": "https://boxd.it/2aHW",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "The Song of Sparrows",
+      "subtitle": "2008",
+      "url": "https://boxd.it/uJY",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "The Stranger",
+      "subtitle": "2025",
+      "url": "https://boxd.it/STpW",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4.5"
+    },
+    {
+      "title": "The Substance",
+      "subtitle": "2024",
+      "url": "https://boxd.it/zanS",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2.5"
+    },
+    {
+      "title": "The Swimming Pool",
+      "subtitle": "1969",
+      "url": "https://boxd.it/23BC",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "The Virgin Suicides",
+      "subtitle": "1999",
+      "url": "https://boxd.it/28JG",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "The Wolf of Wall Street",
+      "subtitle": "2013",
+      "url": "https://boxd.it/3C1m",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "The Worst Person in the World",
+      "subtitle": "2021",
+      "url": "https://boxd.it/oyws",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Three Colours: Blue",
+      "subtitle": "1993",
+      "url": "https://boxd.it/2b7K",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Three Colours: White",
+      "subtitle": "1994",
+      "url": "https://boxd.it/2b7A",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "To Die For",
+      "subtitle": "1995",
+      "url": "https://boxd.it/2a5o",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "Toy Story",
+      "subtitle": "1995",
+      "url": "https://boxd.it/29qA",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "5"
+    },
+    {
+      "title": "Toy Story 2",
+      "subtitle": "1999",
+      "url": "https://boxd.it/29qq",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Toy Story 3",
+      "subtitle": "2010",
+      "url": "https://boxd.it/1WRe",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "3"
+    },
+    {
+      "title": "Toy Story 4",
+      "subtitle": "2019",
+      "url": "https://boxd.it/9ALu",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "0.5"
+    },
+    {
+      "title": "Trainspotting",
+      "subtitle": "1996",
+      "url": "https://boxd.it/29XY",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Trouble Every Day",
+      "subtitle": "2001",
+      "url": "https://boxd.it/115M",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "1.5"
+    },
+    {
+      "title": "Vicky Cristina Barcelona",
+      "subtitle": "2008",
+      "url": "https://boxd.it/23rW",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "2"
+    },
+    {
+      "title": "Watching the Detectives",
+      "subtitle": "2007",
+      "url": "https://boxd.it/1B3i",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "White Status",
+      "subtitle": "2011",
+      "url": "https://boxd.it/15Qn0",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "4"
+    },
+    {
+      "title": "Wuthering Heights",
+      "subtitle": "2026",
+      "url": "https://boxd.it/OdIa",
+      "groups": [
+        "Watched",
+        "Rated"
+      ],
+      "rating": "0.5"
+    }
+  ],
+  "books": [
+    {
+      "title": "Bread and Wine",
+      "subtitle": "Ignazio Silone",
+      "groups": [
+        "to-read"
+      ],
+      "url": "https://www.goodreads.com/book/show/175040",
+      "rating": "4.0"
+    },
+    {
+      "title": "L'Étranger",
+      "subtitle": "Albert Camus",
+      "groups": [
+        "read"
+      ],
+      "url": "https://www.goodreads.com/book/show/15688",
+      "rating": "4.0"
+    },
+    {
+      "title": "One Hundred Years of Solitude",
+      "subtitle": "Gabriel García Márquez",
+      "groups": [
+        "did-not-finish"
+      ],
+      "url": "https://www.goodreads.com/book/show/320",
+      "rating": "4.0"
+    },
+    {
+      "title": "Pride and Prejudice",
+      "subtitle": "Jane Austen",
+      "groups": [
+        "did-not-finish"
+      ],
+      "url": "https://www.goodreads.com/book/show/129915654",
+      "rating": "3.0"
+    },
+    {
+      "title": "Symphony of the Dead",
+      "subtitle": "Abbas Maroufi",
+      "groups": [
+        "read"
+      ],
+      "url": "https://www.goodreads.com/book/show/758283",
+      "rating": "5.0"
+    },
+    {
+      "title": "The Bell Jar",
+      "subtitle": "Sylvia Plath",
+      "groups": [
+        "to-read"
+      ],
+      "url": "https://www.goodreads.com/book/show/56616095"
+    },
+    {
+      "title": "The Diary Of A Superfluous Man",
+      "subtitle": "Ivan Turgenev",
+      "groups": [
+        "read"
+      ],
+      "url": "https://www.goodreads.com/book/show/14441260"
+    },
+    {
+      "title": "The Silent Patient",
+      "subtitle": "Alex Michaelides",
+      "groups": [
+        "to-read"
+      ],
+      "url": "https://www.goodreads.com/book/show/40097951"
+    }
+  ]
+}

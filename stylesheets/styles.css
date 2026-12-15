@@ -404,3 +404,73 @@ h1, h2, h3 {
 .profile-title h1, .cv-header strong, .pub-text strong {
   font-family: "Lora", Georgia, serif;
 }
+
+/* Personal interests: a separate glass card between profile and footer. */
+.wrapper {
+  display: grid;
+  grid-template-columns: 285px minmax(0, 680px);
+  grid-template-areas: "profile academic" "interests academic" "footer academic";
+  grid-template-rows: min-content min-content 1fr;
+  gap: 20px 35px;
+  align-items: start;
+}
+header.profile-box, section.academic-box, section.interests-box, footer {
+  position: static;
+  float: none;
+  width: auto;
+  margin: 0;
+  min-width: 0;
+}
+header.profile-box { grid-area: profile; }
+section.academic-box { grid-area: academic; }
+footer { grid-area: footer; }
+section.interests-box { grid-area: interests; padding: 20px; }
+.interests-box #interests-title {
+  font-family: "Lora", Georgia, serif;
+  font-size: 21px;
+  color: #111;
+  margin: 0 0 7px;
+  padding: 0;
+  border: 0;
+}
+.interests-intro { font-size: 12px; color: #4b5563; margin: 0 0 14px; }
+.interest-cards { display: grid; gap: 9px; }
+.interest-card { background: #f8fafc; border: 1px solid #d1e8df; border-radius: 9px; overflow: hidden; }
+.interest-card summary { display: flex; align-items: center; gap: 9px; padding: 10px 9px; cursor: pointer; list-style: none; }
+.interest-card summary::-webkit-details-marker { display: none; }
+.interest-card summary:hover { background: #ecfdf5; }
+.interest-card summary:focus-visible, .interest-content a:focus-visible, .interest-content button:focus-visible { outline: 2px solid #059669; outline-offset: -2px; }
+.interest-icon { width: 30px; height: 30px; flex: 0 0 30px; display: grid; place-items: center; border-radius: 8px; font-size: 20px; }
+.cinephile .interest-icon { background: #202830; }
+.letterboxd-dots { display: flex; align-items: center; }
+.letterboxd-dots b { display: block; width: 8px; height: 8px; border-radius: 50%; background: #ff8000; }
+.letterboxd-dots b:nth-child(2) { background: #00e054; }
+.letterboxd-dots b:nth-child(3) { background: #40bcf4; }
+.bookworm .interest-icon { background: #f1e7d6; color: #65472c; }
+.musicophile .interest-icon { background: #d9f6e5; color: #14773e; }
+.interest-heading { flex: 1; min-width: 0; line-height: 1.3; }
+.interest-heading strong { display: block; font-size: 14px; }
+.interest-heading small { display: block; font-size: 10px; color: #53605b; margin-top: 3px; }
+.interest-chevron { width: 7px; height: 7px; border-right: 1.5px solid #64756d; border-bottom: 1.5px solid #64756d; transform: rotate(45deg); margin: 0 3px 4px 0; }
+.interest-card[open] .interest-chevron { transform: rotate(225deg); margin-bottom: -2px; }
+.interest-content { padding: 10px; border-top: 1px solid #deebe4; }
+.interest-status { font-size: 12px; color: #53605b; margin: 0 0 8px; overflow-wrap: anywhere; }
+.interest-content a { font-size: 12px; overflow-wrap: anywhere; }
+.interest-profile, .interest-playlist { display: block; margin-bottom: 8px; }
+.interest-content [hidden] { display: none !important; }
+.interest-label { display: block; font-size: 11px; margin: 6px 0 3px; }
+.interest-content input, .interest-content select, .interest-more { box-sizing: border-box; width: 100%; font: inherit; font-size: 12px; border: 1px solid #cbded4; border-radius: 6px; background: white; color: #1a2e22; padding: 6px; }
+.interest-results { list-style: none; padding: 0; margin: 8px 0; max-height: 330px; overflow-y: auto; }
+.interest-results li { padding: 7px 0; border-top: 1px solid #e4ede8; overflow-wrap: anywhere; }
+.interest-results li:first-child { border-top: none; }
+.interest-results a, .interest-results strong { display: block; font-size: 12px; font-weight: 600; }
+.interest-results small { display: block; color: #53605b; font-size: 11px; }
+.interest-more { cursor: pointer; background: #ecfdf5; color: #047857; font-weight: 600; }
+.spotify-player iframe { width: 100%; height: 352px; border: 0; border-radius: 9px; display: block; }
+@media print, screen and (max-width: 1100px) {
+  .wrapper { width: auto; grid-template-columns: minmax(0, 1fr); grid-template-areas: "profile" "interests" "academic" "footer"; grid-template-rows: auto; gap: 20px; }
+  section.interests-box { padding: 22px; }
+  .interest-card summary { padding: 12px; }
+  .interest-heading strong { font-size: 16px; }
+  .interest-heading small { font-size: 12px; }
+}

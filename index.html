@@ -18,7 +18,7 @@
     <header class="profile-box">
       <div class="profile-title">
         <div class="avatar-wrapper">
-          <img src="contents/%20profile.jpg" onerror="this.onerror=null;this.src='contents/profile.jpg';" alt="Nima Yadollahi" class="profile-pic">
+          <img src="contents/profile.jpg" alt="Nima Yadollahi" class="profile-pic">
         </div>
         <h1>Nima Yadollahi</h1>
       </div>
@@ -65,7 +65,48 @@
       </ul>
     </header>
 
-    <section>
+    <section class="interests-box" aria-labelledby="interests-title">
+      <h2 id="interests-title">My interests</h2>
+      <p class="interests-intro">Beyond physics: films, books and music.</p>
+      <div class="interest-cards">
+        <details class="interest-card cinephile" id="cinephile" open>
+          <summary><span class="interest-icon" aria-hidden="true"><span class="letterboxd-dots"><b></b><b></b><b></b></span></span><span class="interest-heading"><strong>Cinephile</strong><small>Letterboxd · Films &amp; lists</small></span><span class="interest-chevron" aria-hidden="true"></span></summary>
+          <div class="interest-content" data-collection="films">
+            <p class="interest-status" role="status">Explore my films, ratings and lists on Letterboxd.</p>
+            <a class="interest-profile" href="https://letterboxd.com/nim4ngel/" target="_blank" rel="noopener noreferrer">View my Letterboxd <span aria-hidden="true">↗</span></a>
+            <div class="interest-library" hidden>
+              <label class="interest-label" for="film-search">Search films</label><input id="film-search" type="search" placeholder="Film title or year">
+              <label class="interest-label" for="film-filter">Collection</label><select id="film-filter"></select>
+              <ul class="interest-results"></ul><button class="interest-more" type="button" hidden>Show more</button>
+            </div>
+          </div>
+        </details>
+        <details class="interest-card bookworm" id="bookworm">
+          <summary><span class="interest-icon" aria-hidden="true"><i class="fa-brands fa-goodreads-g"></i></span><span class="interest-heading"><strong>Bookworm</strong><small>Goodreads · My bookshelf</small></span><span class="interest-chevron" aria-hidden="true"></span></summary>
+          <div class="interest-content" data-collection="books">
+            <p class="interest-status" role="status">Explore my bookshelf on Goodreads.</p>
+            <a class="interest-profile" href="https://www.goodreads.com/user/show/191626893-nima" target="_blank" rel="noopener noreferrer">View my Goodreads <span aria-hidden="true">↗</span></a>
+            <div class="interest-library" hidden>
+              <label class="interest-label" for="book-search">Search books</label><input id="book-search" type="search" placeholder="Title or author">
+              <label class="interest-label" for="book-filter">Shelf</label><select id="book-filter"></select>
+              <ul class="interest-results"></ul><button class="interest-more" type="button" hidden>Show more</button>
+            </div>
+          </div>
+        </details>
+        <details class="interest-card musicophile" id="musicophile">
+          <summary><span class="interest-icon" aria-hidden="true"><i class="fa-brands fa-spotify"></i></span><span class="interest-heading"><strong>Musicophile</strong><small>Spotify · Liked songs</small></span><span class="interest-chevron" aria-hidden="true"></span></summary>
+          <div class="interest-content" data-collection="music">
+            <p class="interest-status" role="status">Listen to my Spotify playlist, My musics.</p>
+            <a class="interest-profile" href="https://open.spotify.com/user/31ek5vyitjol4yjngmbzw47l3aaq" target="_blank" rel="noopener noreferrer">View my Spotify <span aria-hidden="true">↗</span></a>
+            <a class="interest-playlist" href="https://open.spotify.com/playlist/4pRcwFOXpkTnWTewVbxyuf" target="_blank" rel="noopener noreferrer">Open My musics on Spotify <span aria-hidden="true">↗</span></a>
+            <div class="spotify-player" hidden></div>
+          </div>
+        </details>
+      </div>
+      <noscript><p>Enable JavaScript to browse imported collections, or use the profile links above.</p></noscript>
+    </section>
+
+    <section class="academic-box">
       <h1>Who am I?</h1>
 
       <p> 
@@ -153,12 +194,14 @@
   </div>
 
   <script src="javascripts/scale.fix.js"></script>
+  <script src="javascripts/interests.js" defer></script>
 
   <!-- Custom WebGL Faint & Slow Glowing Green Fluid Simulation -->
   <script>
     const canvas = document.getElementById('fluid-canvas');
     const gl = canvas.getContext('webgl');
 
+    if (gl) {
     function resize() {
       canvas.width = window.innerWidth;
       canvas.height = window.innerHeight;
@@ -316,6 +359,7 @@
       requestAnimationFrame(render);
     }
     requestAnimationFrame(render);
+    }
   </script>
 </body>
 </html>
