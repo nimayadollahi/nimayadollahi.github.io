@@ -1679,73 +1679,171 @@
   ],
   "books": [
     {
+      "title": "A Gentle Creature",
+      "subtitle": "Fyodor Dostoevsky",
+      "url": "https://www.goodreads.com/book/show/6379901",
+      "groups": [
+        "Read"
+      ],
+      "rating": 4
+    },
+    {
+      "title": "A Gentle Creature and Other Stories: White Nights; A Gentle Creature; The Dream of a Ridiculous Man",
+      "subtitle": "Fyodor Dostoevsky",
+      "url": "https://www.goodreads.com/book/show/19246801",
+      "groups": [
+        "Read"
+      ],
+      "rating": 5
+    },
+    {
+      "title": "A Hunger Artist (Short Prose of Franz Kafka)",
+      "subtitle": "Franz Kafka",
+      "url": "https://www.goodreads.com/book/show/141352",
+      "groups": [
+        "Read"
+      ],
+      "rating": 5
+    },
+    {
+      "title": "Alias Grace",
+      "subtitle": "Margaret Atwood",
+      "url": "https://www.goodreads.com/book/show/72579",
+      "groups": [
+        "Read"
+      ],
+      "rating": 4
+    },
+    {
       "title": "Bread and Wine",
       "subtitle": "Ignazio Silone",
-      "groups": [
-        "to-read"
-      ],
       "url": "https://www.goodreads.com/book/show/175040",
-      "rating": "4.0"
+      "groups": [
+        "To read"
+      ],
+      "rating": 4
+    },
+    {
+      "title": "Der Bau",
+      "subtitle": "Franz Kafka",
+      "url": "https://www.goodreads.com/book/show/12003883",
+      "groups": [
+        "Read"
+      ]
+    },
+    {
+      "title": "In der Strafkolonie",
+      "subtitle": "Franz Kafka",
+      "url": "https://www.goodreads.com/book/show/1509483",
+      "groups": [
+        "Read"
+      ],
+      "rating": 4
     },
     {
       "title": "L'Étranger",
       "subtitle": "Albert Camus",
-      "groups": [
-        "read"
-      ],
       "url": "https://www.goodreads.com/book/show/15688",
-      "rating": "4.0"
+      "groups": [
+        "Read"
+      ],
+      "rating": 4
     },
     {
       "title": "One Hundred Years of Solitude",
       "subtitle": "Gabriel García Márquez",
-      "groups": [
-        "did-not-finish"
-      ],
       "url": "https://www.goodreads.com/book/show/320",
-      "rating": "4.0"
+      "groups": [
+        "Did not finish"
+      ],
+      "rating": 4
     },
     {
       "title": "Pride and Prejudice",
       "subtitle": "Jane Austen",
-      "groups": [
-        "did-not-finish"
-      ],
       "url": "https://www.goodreads.com/book/show/129915654",
-      "rating": "3.0"
+      "groups": [
+        "Did not finish"
+      ],
+      "rating": 3
     },
     {
       "title": "Symphony of the Dead",
       "subtitle": "Abbas Maroufi",
-      "groups": [
-        "read"
-      ],
       "url": "https://www.goodreads.com/book/show/758283",
-      "rating": "5.0"
+      "groups": [
+        "Read"
+      ],
+      "rating": 5
     },
     {
       "title": "The Bell Jar",
       "subtitle": "Sylvia Plath",
+      "url": "https://www.goodreads.com/book/show/56616095",
       "groups": [
-        "to-read"
+        "To read"
+      ]
+    },
+    {
+      "title": "The Blind Owl",
+      "subtitle": "Sadegh Hedayat",
+      "url": "https://www.goodreads.com/book/show/45967",
+      "groups": [
+        "Read"
       ],
-      "url": "https://www.goodreads.com/book/show/56616095"
+      "rating": 3
     },
     {
       "title": "The Diary Of A Superfluous Man",
       "subtitle": "Ivan Turgenev",
+      "url": "https://www.goodreads.com/book/show/14441260",
       "groups": [
-        "read"
+        "Read"
+      ]
+    },
+    {
+      "title": "The Land of Green Plums",
+      "subtitle": "Herta Müller",
+      "url": "https://www.goodreads.com/book/show/230861",
+      "groups": [
+        "Read"
       ],
-      "url": "https://www.goodreads.com/book/show/14441260"
+      "rating": 5
+    },
+    {
+      "title": "The Metamorphosis",
+      "subtitle": "Franz Kafka",
+      "url": "https://www.goodreads.com/book/show/485894",
+      "groups": [
+        "Read"
+      ],
+      "rating": 5
     },
     {
       "title": "The Silent Patient",
       "subtitle": "Alex Michaelides",
+      "url": "https://www.goodreads.com/book/show/40097951",
       "groups": [
-        "to-read"
+        "To read"
+      ]
+    },
+    {
+      "title": "To the Lighthouse",
+      "subtitle": "Virginia Woolf",
+      "url": "https://www.goodreads.com/book/show/59716",
+      "groups": [
+        "Read"
       ],
-      "url": "https://www.goodreads.com/book/show/40097951"
+      "rating": 4
+    },
+    {
+      "title": "White Nights",
+      "subtitle": "Fyodor Dostoevsky",
+      "url": "https://www.goodreads.com/book/show/1772910",
+      "groups": [
+        "Read"
+      ],
+      "rating": 3.75
     }
   ]
 }
