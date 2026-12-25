@@ -214,3 +214,85 @@ html[lang="de"] header ul.contact-links a {
   font-size: 10px;
 }
 header ul.contact-links a { word-break: normal; }
+
+
+/* Sticky top preferences bar */
+
+body {
+    padding-top: 18px;
+}
+
+.site-topbar {
+    position: sticky;
+    top: 12px;
+    z-index: 100;
+    box-sizing: border-box;
+    width: min(100%, 1000px);
+    margin: 0 auto 20px;
+    padding: 12px 18px;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] .site-topbar {
+    background: rgba(15, 26, 21, 0.96);
+    border-color: rgba(74, 222, 149, 0.28);
+}
+
+.site-topbar .site-preferences {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 16px;
+    margin: 0;
+    max-width: none;
+}
+
+.site-topbar .language-control,
+.site-topbar .theme-control {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.site-topbar .preference-label {
+    margin: 0;
+}
+
+.site-topbar select,
+.site-topbar button {
+    width: auto;
+    min-width: 115px;
+}
+
+@media (max-width: 540px) {
+    .site-topbar .site-preferences {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .site-topbar .language-control,
+    .site-topbar .theme-control {
+        display: block;
+    }
+
+    .site-topbar .preference-label {
+        margin-bottom: 5px;
+    }
+
+    .site-topbar select,
+    .site-topbar button {
+        width: 100%;
+        min-width: 0;
+    }
+}
+
+@media print {
+    .site-topbar {
+        display: none;
+    }
+}

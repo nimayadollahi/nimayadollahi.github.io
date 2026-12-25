@@ -29,7 +29,28 @@
   <!-- WebGL Fluid Background Canvas -->
   <canvas id="fluid-canvas"></canvas>
 
-  <div class="wrapper">
+  <div class="site-topbar">
+  <div class="site-preferences" role="group" aria-label="Website preferences">
+    <div class="language-control">
+      <label for="site-language" class="preference-label" data-i18n="language">Language</label>
+      <select id="site-language">
+        <option value="en" lang="en">English</option>
+        <option value="fa" lang="fa">فارسی</option>
+        <option value="fr" lang="fr">Français</option>
+        <option value="de" lang="de">Deutsch</option>
+      </select>
+    </div>
+    <div class="theme-control">
+      <span class="preference-label" data-i18n="appearance">Appearance</span>
+      <button id="site-theme" type="button" aria-pressed="false">
+        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        <span data-theme-label>Dark mode</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="wrapper">
 
     <header class="profile-box">
       <div class="profile-title">
@@ -42,25 +63,6 @@
       <p class="affiliation-text" data-i18n="affiliation">
         Department of Physics, Amirkabir University of Technology
       </p>
-
-      <div class="site-preferences" role="group" aria-label="Website preferences">
-        <div class="language-control">
-          <label for="site-language" class="preference-label" data-i18n="language">Language</label>
-          <select id="site-language">
-            <option value="en" lang="en">English</option>
-            <option value="fa" lang="fa">فارسی</option>
-            <option value="fr" lang="fr">Français</option>
-            <option value="de" lang="de">Deutsch</option>
-          </select>
-        </div>
-        <div class="theme-control">
-          <span class="preference-label" data-i18n="appearance">Appearance</span>
-          <button id="site-theme" type="button" aria-pressed="false">
-            <i class="fa-solid fa-moon" aria-hidden="true"></i>
-            <span data-theme-label>Dark mode</span>
-          </button>
-        </div>
-      </div>
 
       <p class="view">
         <a href="https://github.com/nimayadollahi" class="github-link">
