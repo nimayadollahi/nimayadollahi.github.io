@@ -246,3 +246,42 @@
   setTheme(root.dataset.theme, false);
   setLanguage(root.lang, false);
 })();
+
+/* NIMA DOCUMENT TOPBAR AND MOBILE ORDER START */
+(() => {
+  "use strict";
+  function initMobileOrder() {
+    const wrapper = document.querySelector(".wrapper");
+    if (!wrapper) return;
+    const interests = wrapper.querySelector(":scope > .interests-box");
+    const academic = wrapper.querySelector(":scope > .academic-box");
+    if (!interests || !academic) return;
+
+    // Keep keyboard and screen-reader navigation aligned with the visual order.
+    // Move the same element (not a copy), only when the layout breakpoint changes.
+    const mobile = window.matchMedia(
+      "screen and (max-width: 768px), screen and (max-width: 960px) and (pointer: coarse) and (orientation: landscape)"
+    );
+    function syncOrder() {
+      if (mobile.matches) {
+        if (academic.nextElementSibling !== interests) {
+          wrapper.insertBefore(interests, academic.nextSibling);
+        }
+      } else if (interests.nextElementSibling !== academic) {
+        wrapper.insertBefore(interests, academic);
+      }
+    }
+    syncOrder();
+    if (typeof mobile.addEventListener === "function") {
+      mobile.addEventListener("change", syncOrder);
+    } else if (typeof mobile.addListener === "function") {
+      mobile.addListener(syncOrder);
+    }
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initMobileOrder, { once: true });
+  } else {
+    initMobileOrder();
+  }
+})();
+/* NIMA DOCUMENT TOPBAR AND MOBILE ORDER END */

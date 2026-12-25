@@ -296,3 +296,42 @@ html[data-theme="dark"] .site-topbar {
         display: none;
     }
 }
+
+/* NIMA DOCUMENT TOPBAR AND MOBILE ORDER START */
+/* In normal document flow: scroll away with the beginning of the page. */
+body > .site-topbar {
+  position: static !important;
+  inset: auto !important;
+}
+
+/* Phone layouts only: put the academic information before personal interests. */
+@media screen and (max-width: 768px),
+       screen and (max-width: 960px) and (pointer: coarse) and (orientation: landscape) {
+  .wrapper {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: auto auto auto auto !important;
+    grid-template-areas:
+      "profile"
+      "academic"
+      "interests"
+      "footer" !important;
+  }
+  .wrapper > .profile-box { grid-area: profile !important; }
+  .wrapper > .academic-box { grid-area: academic !important; }
+  .wrapper > .interests-box { grid-area: interests !important; }
+  .wrapper > footer { grid-area: footer !important; }
+  .wrapper > .profile-box,
+  .wrapper > .academic-box,
+  .wrapper > .interests-box,
+  .wrapper > footer {
+    width: auto !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    justify-self: stretch !important;
+    float: none !important;
+    position: static !important;
+  }
+}
+/* NIMA DOCUMENT TOPBAR AND MOBILE ORDER END */
