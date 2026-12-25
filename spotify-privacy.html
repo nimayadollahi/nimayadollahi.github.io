@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spotify integration — data and privacy</title>
+<script>
+try { document.documentElement.dataset.theme = localStorage.getItem('nima-theme') || (matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'); } catch (_) {}
+</script>
+<style>
+:root{color-scheme:light;--bg:#f4faf6;--card:white;--text:#173326;--link:#08734e}
+:root[data-theme=dark]{color-scheme:dark;--bg:#07130e;--card:#14291f;--text:#e4f1e8;--link:#85e6b4}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,sans-serif;padding:24px}
+main{box-sizing:border-box;max-width:700px;margin:24px auto;background:var(--card);padding:32px;border-radius:14px;border:1px solid #16a36c55}
+a{color:var(--link)}h1{line-height:1.2}
+</style>
+</head>
+<body><main>
+<a href="./">← Nima Yadollahi</a>
+<h1>Spotify integration: data and privacy</h1>
+<p>This personal, non-commercial website can display the website owner's own saved songs and recently played tracks, only after the owner authorizes Spotify access and enables publication.</p>
+<ul>
+<li>The integration requests read-only access to the owner's saved tracks and recent listening history. It does not request permission to modify playlists, control playback, or change the owner's account.</li>
+<li>When enabled, up to 20 track titles, artist names and Spotify links from each list are published. Exact play times, tokens and other private account details are excluded. The generated snapshot is refreshed by GitHub Actions and is not committed to the source repository.</li>
+<li>Visitors are not asked to log in to Spotify by this integration. Links and embedded players are provided by Spotify and may be subject to Spotify's own privacy and cookie policies.</li>
+<li>The owner can stop automatic publishing by disabling the repository's SPOTIFY_PUBLISH variable, revoking access in Spotify's connected apps, and redeploying the website. Previously published information may remain in third-party browser caches or archived copies outside the owner's control.</li>
+</ul>
+<p><a href="https://www.spotify.com/legal/privacy-policy/">Spotify privacy policy</a> · <a href="https://www.spotify.com/account/apps/">Manage Spotify app access</a></p>
+<p>Contact: <a href="mailto:yadollahinima83@gmail.com">yadollahinima83@gmail.com</a>.</p>
+</main></body></html>

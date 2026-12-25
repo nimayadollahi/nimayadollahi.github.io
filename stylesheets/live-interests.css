@@ -1,0 +1,55 @@
+/* Live account cards, inheriting the existing dark/light themes. */
+.live-interest {
+  padding: 10px;
+  margin: 12px 0;
+  border: 1px solid #cee1d6;
+  border-radius: 8px;
+  background: #fff;
+  overflow: hidden;
+  min-width: 0;
+}
+.live-interest .live-interest-title {
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #164b36;
+  margin: 0 0 6px;
+}
+.live-music-title { display: flex; align-items: center; gap: 6px; }
+.live-music-title i { color: #1db954; font-size: 17px; }
+.live-interest .live-interest-status, .live-snapshot-note {
+  font-size: 11px;
+  color: #53605b;
+  overflow-wrap: anywhere;
+  margin: 0 0 7px;
+}
+.live-snapshot-note { border-top: 1px solid #deebe4; padding-top: 9px; }
+.live-interest-list {
+  list-style: none;
+  padding: 0;
+  margin: 5px 0 7px;
+  max-height: 250px;
+  overflow-y: auto;
+}
+.live-interest-list li {
+  border-bottom: 1px solid #e2ece6;
+  padding: 7px 0;
+  overflow-wrap: anywhere;
+}
+.live-interest-list li:last-child { border: 0; }
+.live-track-title { display: block; font-weight: 600; font-size: 12px; }
+.live-track-meta { display: block; color: #53605b; font-size: 11px; }
+.live-track-group { padding: 5px 0; border-bottom: 1px solid #e2ece6; }
+.live-track-group summary { font-weight: 600; cursor: pointer; font-size: 12px; }
+.live-track-group .live-interest-list { margin: 0; }
+.live-privacy-link { display: block; font-size: 11px !important; margin-top: 8px; }
+.goodreads-live-widget { display: block; width: 100%; height: 340px; border: 0; background: #fff; }
+html[data-theme="dark"] .live-interest { background: #182b22; border-color: #36574a; }
+html[data-theme="dark"] .live-interest .live-interest-title { color: #dcefe4; }
+html[data-theme="dark"] .live-interest .live-interest-status,
+html[data-theme="dark"] .live-snapshot-note,
+html[data-theme="dark"] .live-track-meta { color: #b4c8bc; }
+html[data-theme="dark"] .live-interest-list li,
+html[data-theme="dark"] .live-track-group,
+html[data-theme="dark"] .live-snapshot-note { border-color: #36574a; }
