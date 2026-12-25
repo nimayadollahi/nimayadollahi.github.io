@@ -2,36 +2,32 @@
   "use strict";
   const words = {
     en: {
-      film: "Recent Letterboxd activity", book: "Goodreads bookshelf", music: "My Spotify activity",
+      film: "Recent Letterboxd activity", music: "My Spotify activity",
       checked: "Last checked", loading: "Checking for updates…", unavailable: "Live data unavailable. The saved collection is still available.",
       noFilms: "No recent film entries in the public feed.", snapshot: "Saved collection · manual snapshot",
       liked: "Liked Songs", recent: "Recently played", noTracks: "No tracks returned.", spotifyPending: "Private library connection is not enabled yet. My public playlist is still available.",
-      spotifyUnavailable: "Spotify data unavailable. Please check again later.", booksPending: "The Goodreads live widget is not connected yet. Open my Goodreads profile or view the saved bookshelf.",
-      booksConnected: "Bookshelf displayed by Goodreads.", privacy: "Data and privacy", source: "Source: Spotify", sourceLetterboxd: "Source: Letterboxd"
+      spotifyUnavailable: "Spotify data unavailable. Please check again later.", privacy: "Data and privacy", source: "Source: Spotify", sourceLetterboxd: "Source: Letterboxd"
     },
     fa: {
-      film: "فعالیت اخیر در Letterboxd", book: "کتابخانه Goodreads", music: "فعالیت من در Spotify",
+      film: "فعالیت اخیر در Letterboxd", music: "فعالیت من در Spotify",
       checked: "آخرین بررسی", loading: "در حال بررسی به‌روزرسانی…", unavailable: "داده زنده در دسترس نیست. مجموعه ذخیره‌شده همچنان در دسترس است.",
       noFilms: "فیلم جدیدی در خوراک عمومی ثبت نشده است.", snapshot: "مجموعه ذخیره‌شده · نسخه دستی",
       liked: "آهنگ‌های پسندیده", recent: "اخیراً پخش‌شده", noTracks: "آهنگی دریافت نشد.", spotifyPending: "اتصال کتابخانه خصوصی هنوز فعال نشده است. فهرست پخش عمومی من همچنان در دسترس است.",
-      spotifyUnavailable: "داده‌های Spotify در دسترس نیست. لطفاً بعداً بررسی کنید.", booksPending: "ابزارک زنده Goodreads هنوز متصل نشده است. پروفایل Goodreads یا کتابخانه ذخیره‌شده را ببینید.",
-      booksConnected: "کتابخانه از طریق Goodreads نمایش داده می‌شود.", privacy: "داده و حریم خصوصی", source: "منبع: Spotify", sourceLetterboxd: "منبع: Letterboxd"
+      spotifyUnavailable: "داده‌های Spotify در دسترس نیست. لطفاً بعداً بررسی کنید.", privacy: "داده و حریم خصوصی", source: "منبع: Spotify", sourceLetterboxd: "منبع: Letterboxd"
     },
     fr: {
-      film: "Activité récente sur Letterboxd", book: "Bibliothèque Goodreads", music: "Mon activité Spotify",
+      film: "Activité récente sur Letterboxd", music: "Mon activité Spotify",
       checked: "Dernière vérification", loading: "Recherche de mises à jour…", unavailable: "Données en direct indisponibles. La collection enregistrée reste accessible.",
       noFilms: "Aucun film récent dans le flux public.", snapshot: "Collection enregistrée · instantané manuel",
       liked: "Titres aimés", recent: "Écoutes récentes", noTracks: "Aucun titre renvoyé.", spotifyPending: "La connexion à la bibliothèque privée n’est pas encore activée. Ma playlist publique reste accessible.",
-      spotifyUnavailable: "Données Spotify indisponibles. Réessayez plus tard.", booksPending: "Le widget Goodreads n’est pas encore connecté. Consultez mon profil Goodreads ou ma bibliothèque enregistrée.",
-      booksConnected: "Bibliothèque affichée par Goodreads.", privacy: "Données et confidentialité", source: "Source : Spotify", sourceLetterboxd: "Source : Letterboxd"
+      spotifyUnavailable: "Données Spotify indisponibles. Réessayez plus tard.", privacy: "Données et confidentialité", source: "Source : Spotify", sourceLetterboxd: "Source : Letterboxd"
     },
     de: {
-      film: "Aktuelle Letterboxd-Aktivität", book: "Goodreads-Bücherregal", music: "Meine Spotify-Aktivität",
+      film: "Aktuelle Letterboxd-Aktivität", music: "Meine Spotify-Aktivität",
       checked: "Zuletzt geprüft", loading: "Aktualisierungen werden geprüft…", unavailable: "Live-Daten nicht verfügbar. Die gespeicherte Sammlung bleibt verfügbar.",
       noFilms: "Keine aktuellen Filme im öffentlichen Feed.", snapshot: "Gespeicherte Sammlung · manueller Stand",
       liked: "Lieblingssongs", recent: "Zuletzt gehört", noTracks: "Keine Titel verfügbar.", spotifyPending: "Die private Mediathek ist noch nicht verbunden. Meine öffentliche Playlist bleibt verfügbar.",
-      spotifyUnavailable: "Spotify-Daten nicht verfügbar. Bitte später erneut prüfen.", booksPending: "Das Goodreads-Widget ist noch nicht verbunden. Mein Goodreads-Profil und das gespeicherte Bücherregal bleiben verfügbar.",
-      booksConnected: "Bücherregal von Goodreads.", privacy: "Daten und Datenschutz", source: "Quelle: Spotify", sourceLetterboxd: "Quelle: Letterboxd"
+      spotifyUnavailable: "Spotify-Daten nicht verfügbar. Bitte später erneut prüfen.", privacy: "Daten und Datenschutz", source: "Quelle: Spotify", sourceLetterboxd: "Quelle: Letterboxd"
     }
   };
   const lang = () => Object.hasOwn(words, document.documentElement.lang) ? document.documentElement.lang : "en";
@@ -59,9 +55,8 @@
     return { area, parent };
   };
   const films = mount("films", ".interest-library");
-  const books = mount("books", ".interest-library");
   const music = mount("music", ".spotify-player");
-  if (!films || !books || !music) return;
+  if (!films || !music) return;
 
   // Keep original CSV collections and original Spotify playlist intact.
   const libraryNote = box => {
@@ -73,10 +68,9 @@
     }
     return null;
   };
-  const filmLibraryNote = libraryNote(films), bookLibraryNote = libraryNote(books);
+  const filmLibraryNote = libraryNote(films);
   const base = new URL("data/", document.baseURI);
   let data = null;
-  let widgetState = "checking", widgetFrame = null;
   let requestInProgress = false;
 
   function checked(status, data) {
@@ -122,33 +116,6 @@
     if (filmLibraryNote) filmLibraryNote.textContent = t("snapshot");
   }
 
-  function renderBooks() {
-    // Update the labels in place if the Goodreads frame is already mounted.
-    if (widgetFrame && widgetFrame.parentElement === books.area && widgetState === "ready") {
-      books.area.querySelector(".live-interest-title").textContent = t("book");
-      books.area.querySelector(".live-interest-status").textContent = t("booksConnected");
-      widgetFrame.title = t("book");
-      if (bookLibraryNote) bookLibraryNote.textContent = t("snapshot");
-      return;
-    }
-    books.area.replaceChildren(
-      el("h4", "live-interest-title", t("book")),
-      el("p", "live-interest-status", widgetState === "ready" ? t("booksConnected") :
-        widgetState === "checking" ? t("loading") : t("booksPending"))
-    );
-    if (widgetState === "ready") {
-      if (!widgetFrame) {
-        widgetFrame = el("iframe", "goodreads-live-widget");
-        widgetFrame.src = new URL("goodreads-widget.html", base).href;
-        widgetFrame.loading = "lazy";
-        widgetFrame.setAttribute("sandbox", "allow-scripts allow-popups allow-popups-to-escape-sandbox");
-        widgetFrame.referrerPolicy = "no-referrer";
-      }
-      widgetFrame.title = t("book");
-      books.area.append(widgetFrame);
-    }
-    if (bookLibraryNote) bookLibraryNote.textContent = t("snapshot");
-  }
   function renderMusic() {
     const value = data && data.spotify;
     const opened = new Map([...music.area.querySelectorAll("details[data-track-group]")].map(e => [e.dataset.trackGroup, e.open]));
@@ -199,13 +166,9 @@
     }
   }
 
-  renderFilms(); renderBooks(); renderMusic();
+  renderFilms(); renderMusic();
   refresh();
-  fetch(new URL("goodreads-widget.html", base), { method: "HEAD", cache: "no-store" })
-    .then(r => { widgetState = r.ok && (r.headers.get("content-type") || "").includes("text/html") ? "ready" : "missing"; })
-    .catch(() => { widgetState = "missing"; })
-    .finally(renderBooks);
-  document.addEventListener("site-language-change", () => { renderFilms(); renderBooks(); renderMusic(); });
+  document.addEventListener("site-language-change", () => { renderFilms(); renderMusic(); });
   document.addEventListener("visibilitychange", () => { if (!document.hidden) refresh(); });
   window.setInterval(() => { if (!document.hidden) refresh(); }, 5 * 60 * 1000);
 })();
