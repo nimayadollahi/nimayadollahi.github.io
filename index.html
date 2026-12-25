@@ -1,38 +1,73 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nima Yadollahi</title>
+  <script>
+    // Set stored preferences before the first paint.
+    (() => {
+      let theme, lang;
+      try {
+        theme = localStorage.getItem('nima-theme');
+        lang = localStorage.getItem('nima-language');
+      } catch (_) {}
+      const root = document.documentElement;
+      root.dataset.theme = ['light', 'dark'].includes(theme) ? theme :
+        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      root.lang = ['en','fa','fr','de'].includes(lang) ? lang : 'en';
+      root.dir = root.lang === 'fa' ? 'rtl' : 'ltr';
+    })();
+  </script>
   <link rel="stylesheet" href="stylesheets/styles.css">
   <link rel="stylesheet" href="stylesheets/pygment_trac.css">
   <!-- Font Awesome for GitHub, LinkedIn, Email, and CV icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="stylesheets/site-preferences.css">
 </head>
 <body>
   <!-- WebGL Fluid Background Canvas -->
   <canvas id="fluid-canvas"></canvas>
- 
+
   <div class="wrapper">
 
     <header class="profile-box">
       <div class="profile-title">
         <div class="avatar-wrapper">
-          <img src="contents/profile.jpg" alt="Nima Yadollahi" class="profile-pic">
+          <img src="contents/profile.jpg" alt="Nima Yadollahi" data-i18n-alt="name" class="profile-pic">
         </div>
-        <h1>Nima Yadollahi</h1>
+        <h1 data-i18n="name">Nima Yadollahi</h1>
       </div>
 
-      <p class="affiliation-text">
+      <p class="affiliation-text" data-i18n="affiliation">
         Department of Physics, Amirkabir University of Technology
       </p>
+
+      <div class="site-preferences" role="group" aria-label="Website preferences">
+        <div class="language-control">
+          <label for="site-language" class="preference-label" data-i18n="language">Language</label>
+          <select id="site-language">
+            <option value="en" lang="en">English</option>
+            <option value="fa" lang="fa">فارسی</option>
+            <option value="fr" lang="fr">Français</option>
+            <option value="de" lang="de">Deutsch</option>
+          </select>
+        </div>
+        <div class="theme-control">
+          <span class="preference-label" data-i18n="appearance">Appearance</span>
+          <button id="site-theme" type="button" aria-pressed="false">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+            <span data-theme-label>Dark mode</span>
+          </button>
+        </div>
+      </div>
 
       <p class="view">
         <a href="https://github.com/nimayadollahi" class="github-link">
           <i class="fa-brands fa-github"></i>
           <span>
-            View My GitHub Profile
-            <small>nimayadollahi</small>
+            <span data-i18n="github">View My GitHub Profile</span>
+            <small dir="ltr">nimayadollahi</small>
           </span>
         </a>
       </p>
@@ -41,64 +76,64 @@
         <li class="link-email">
           <a href="mailto:yadollahinima83@gmail.com">
             <i class="fa-solid fa-envelope bg-icon"></i>
-            Email <strong>me</strong>
+            <span data-i18n="emailTop">Email</span> <strong data-i18n="emailBottom">me</strong>
           </a>
         </li>
         <li class="link-scholar">
           <a href="https://scholar.google.com/citations?user=YOUR_USER_ID" target="_blank" rel="noopener noreferrer">
             <i class="fa-solid fa-graduation-cap bg-icon"></i>
-            Google <strong>Scholar</strong>
+            <span>Google</span> <strong>Scholar</strong>
           </a>
         </li>
         <li class="link-linkedin">
           <a href="https://www.linkedin.com/in/nima-yadollahi-669893279" target="_blank" rel="noopener noreferrer">
             <i class="fa-brands fa-linkedin bg-icon"></i>
-            LinkedIn <strong>profile</strong>
+            <span>LinkedIn</span> <strong data-i18n="profile">profile</strong>
           </a>
         </li>
         <li class="link-cv">
           <a href="contents/CV.pdf" target="_blank" rel="noopener noreferrer">
             <i class="fa-solid fa-file-pdf bg-icon"></i>
-            Download <strong>CV</strong>
+            <span data-i18n="download">Download</span> <strong>CV</strong>
           </a>
         </li>
       </ul>
     </header>
 
     <section class="interests-box" aria-labelledby="interests-title">
-      <h2 id="interests-title">My interests</h2>
-      <p class="interests-intro">Beyond physics: films, books and music.</p>
+      <h2 id="interests-title" data-i18n="interests">My interests</h2>
+      <p class="interests-intro" data-i18n="interestsIntro">Beyond physics: films, books and music.</p>
       <div class="interest-cards">
         <details class="interest-card cinephile" id="cinephile" open>
-          <summary><span class="interest-icon" aria-hidden="true"><span class="letterboxd-dots"><b></b><b></b><b></b></span></span><span class="interest-heading"><strong>Cinephile</strong><small>Letterboxd · Films &amp; lists</small></span><span class="interest-chevron" aria-hidden="true"></span></summary>
+          <summary><span class="interest-icon" aria-hidden="true"><span class="letterboxd-dots"><b></b><b></b><b></b></span></span><span class="interest-heading"><strong data-i18n="cinephile">Cinephile</strong><small data-i18n="filmsPlatform">Letterboxd · Films &amp; lists</small></span><span class="interest-chevron" aria-hidden="true"></span></summary>
           <div class="interest-content" data-collection="films">
-            <p class="interest-status" role="status">Explore my films, ratings and lists on Letterboxd.</p>
-            <a class="interest-profile" href="https://letterboxd.com/nim4ngel/" target="_blank" rel="noopener noreferrer">View my Letterboxd <span aria-hidden="true">↗</span></a>
+            <p class="interest-status" role="status" data-i18n="filmsStatus">Explore my films, ratings and lists on Letterboxd.</p>
+            <a class="interest-profile" href="https://letterboxd.com/nim4ngel/" target="_blank" rel="noopener noreferrer"><span data-i18n="letterboxd">View my Letterboxd</span> <span aria-hidden="true">↗</span></a>
             <div class="interest-library" hidden>
-              <label class="interest-label" for="film-search">Search films</label><input id="film-search" type="search" placeholder="Film title or year">
-              <label class="interest-label" for="film-filter">Collection</label><select id="film-filter"></select>
-              <ul class="interest-results"></ul><button class="interest-more" type="button" hidden>Show more</button>
+              <label class="interest-label" for="film-search" data-i18n="filmSearch">Search films</label><input id="film-search" type="search" placeholder="Film title or year" data-i18n-placeholder="filmPlaceholder">
+              <label class="interest-label" for="film-filter" data-i18n="collection">Collection</label><select id="film-filter"></select>
+              <ul class="interest-results"></ul><button class="interest-more" type="button" hidden data-i18n="more">Show more</button>
             </div>
           </div>
         </details>
         <details class="interest-card bookworm" id="bookworm">
-          <summary><span class="interest-icon" aria-hidden="true"><i class="fa-brands fa-goodreads-g"></i></span><span class="interest-heading"><strong>Bookworm</strong><small>Goodreads · My bookshelf</small></span><span class="interest-chevron" aria-hidden="true"></span></summary>
+          <summary><span class="interest-icon" aria-hidden="true"><i class="fa-brands fa-goodreads-g"></i></span><span class="interest-heading"><strong data-i18n="bookworm">Bookworm</strong><small data-i18n="booksPlatform">Goodreads · My bookshelf</small></span><span class="interest-chevron" aria-hidden="true"></span></summary>
           <div class="interest-content" data-collection="books">
-            <p class="interest-status" role="status">Explore my bookshelf on Goodreads.</p>
-            <a class="interest-profile" href="https://www.goodreads.com/user/show/191626893-nima" target="_blank" rel="noopener noreferrer">View my Goodreads <span aria-hidden="true">↗</span></a>
+            <p class="interest-status" role="status" data-i18n="booksStatus">Explore my bookshelf on Goodreads.</p>
+            <a class="interest-profile" href="https://www.goodreads.com/user/show/191626893-nima" target="_blank" rel="noopener noreferrer"><span data-i18n="goodreads">View my Goodreads</span> <span aria-hidden="true">↗</span></a>
             <div class="interest-library" hidden>
-              <label class="interest-label" for="book-search">Search books</label><input id="book-search" type="search" placeholder="Title or author">
-              <label class="interest-label" for="book-filter">Shelf</label><select id="book-filter"></select>
-              <ul class="interest-results"></ul><button class="interest-more" type="button" hidden>Show more</button>
+              <label class="interest-label" for="book-search" data-i18n="bookSearch">Search books</label><input id="book-search" type="search" placeholder="Title or author" data-i18n-placeholder="bookPlaceholder">
+              <label class="interest-label" for="book-filter" data-i18n="shelf">Shelf</label><select id="book-filter"></select>
+              <ul class="interest-results"></ul><button class="interest-more" type="button" hidden data-i18n="more">Show more</button>
             </div>
           </div>
         </details>
         <details class="interest-card musicophile" id="musicophile">
-          <summary><span class="interest-icon" aria-hidden="true"><i class="fa-brands fa-spotify"></i></span><span class="interest-heading"><strong>Musicophile</strong><small>Spotify · Liked songs</small></span><span class="interest-chevron" aria-hidden="true"></span></summary>
+          <summary><span class="interest-icon" aria-hidden="true"><i class="fa-brands fa-spotify"></i></span><span class="interest-heading"><strong data-i18n="musicophile">Musicophile</strong><small data-i18n="musicPlatform">Spotify · Liked songs</small></span><span class="interest-chevron" aria-hidden="true"></span></summary>
           <div class="interest-content" data-collection="music">
-            <p class="interest-status" role="status">Listen to my Spotify playlist, My musics.</p>
-            <a class="interest-profile" href="https://open.spotify.com/user/31ek5vyitjol4yjngmbzw47l3aaq" target="_blank" rel="noopener noreferrer">View my Spotify <span aria-hidden="true">↗</span></a>
-            <a class="interest-playlist" href="https://open.spotify.com/playlist/4pRcwFOXpkTnWTewVbxyuf" target="_blank" rel="noopener noreferrer">Open My musics on Spotify <span aria-hidden="true">↗</span></a>
+            <p class="interest-status" role="status" data-i18n="musicStatus">Listen to my Spotify playlist, My musics.</p>
+            <a class="interest-profile" href="https://open.spotify.com/user/31ek5vyitjol4yjngmbzw47l3aaq" target="_blank" rel="noopener noreferrer"><span data-i18n="spotify">View my Spotify</span> <span aria-hidden="true">↗</span></a>
+            <a class="interest-playlist" href="https://open.spotify.com/playlist/4pRcwFOXpkTnWTewVbxyuf" target="_blank" rel="noopener noreferrer"><span data-i18n="playlist">Open My musics on Spotify</span> <span aria-hidden="true">↗</span></a>
             <div class="spotify-player" hidden></div>
           </div>
         </details>
@@ -107,93 +142,96 @@
     </section>
 
     <section class="academic-box">
-      <h1>Who am I?</h1>
+      <h1 data-i18n="aboutHeading">Who am I?</h1>
 
-      <p> 
-        I'm an M.Sc. student in Optics &amp; Laser at Amirkabir University of Technology (Tehran Polytechnic), 
-        where I also received my B.Sc. in Physics and built a foundation in quantum computing and classical machine learning. 
+      <p data-i18n="about">
+        I'm an M.Sc. student in Optics &amp; Laser at Amirkabir University of Technology (Tehran Polytechnic),
+        where I also received my B.Sc. in Physics and built a foundation in quantum computing and classical machine learning.
         My research currently focuses on quantum machine learning and physics-informed neural networks.
       </p>
 
-      <h3>Research Interests</h3>
+      <h3 data-i18n="researchInterests">Research Interests</h3>
       <ul>
-        <li>Quantum Information</li>
-        <li>Photonic integrated circuits</li>
-        <li>Physics-informed neural networks</li>
-        <li>AI for Physics and Experimental Data</li>
+        <li data-i18n="quantumInfo">Quantum Information</li>
+        <li data-i18n="photonic">Photonic integrated circuits</li>
+        <li data-i18n="pinn">Physics-informed neural networks</li>
+        <li data-i18n="aiPhysics">AI for Physics and Experimental Data</li>
       </ul>
 
-      <h2>Research experience</h2>
+      <h2 data-i18n="researchExperience">Research experience</h2>
 
       <div class="cv-item">
         <div class="cv-header">
-          <strong>Quantum Boltzmann Machines</strong>
+          <strong data-i18n="qbmTitle">Quantum Boltzmann Machines</strong>
         </div>
-          <p>
-          For the past year, I have been researching generative quantum machine learning models at 
-          <a href="https://qucal.aut.ac.ir/" target="_blank" rel="noopener noreferrer">QuCal</a> 
-          under the supervision of 
-          <a href="https://scholar.google.com/citations?hl=en&user=jBCvDdQAAAAJ" target="_blank" rel="noopener noreferrer">Prof. Negar Ashari Astani</a>, 
-          with a particular focus on Quantum Boltzmann Machines (QBM). We implemented several QBM 
-          training pipelines and surrogate modeling tools to circumvent expensive quantum derivatives, 
+        <p data-i18n-html="qbmBody">
+          For the past year, I have been researching generative quantum machine learning models at
+          <a href="https://qucal.aut.ac.ir/" target="_blank" rel="noopener noreferrer">QuCal</a>
+          under the supervision of
+          <a href="https://scholar.google.com/citations?hl=en&amp;user=jBCvDdQAAAAJ" target="_blank" rel="noopener noreferrer">Prof. Negar Ashari Astani</a>,
+          with a particular focus on Quantum Boltzmann Machines (QBM). We implemented several QBM
+          training pipelines and surrogate modeling tools to circumvent expensive quantum derivatives,
           which are caused by the non-commutative nature of quantum mechanics.
-          </p>
+        </p>
       </div>
 
       <div class="cv-item">
         <div class="cv-header">
-          <strong>Physics-Aware Neural Networks for Laser-Induced Fluorescence</strong>
+          <strong data-i18n="lifTitle">Physics-Aware Neural Networks for Laser-Induced Fluorescence</strong>
         </div>
-        <p>
-          Developed a machine learning framework for rapid detection and quantification of hazelnut oil adulteration (0&ndash;30%) 
-          using laser-induced fluorescence (LIF) spectra. Designed a compact 1D residual CNN (32K parameters) across eight spectral 
-          representations, followed by RBF-kernel SVM/SVR models. Achieved 100.00% excitation-laser, 98.08% adulterant-type, and 91.03% 
+        <p data-i18n-html="lifBody">
+          Developed a machine learning framework for rapid detection and quantification of hazelnut oil adulteration (0&ndash;30%)
+          using laser-induced fluorescence (LIF) spectra. Designed a compact 1D residual CNN (32K parameters) across eight spectral
+          representations, followed by RBF-kernel SVM/SVR models. Achieved 100.00% excitation-laser, 98.08% adulterant-type, and 91.03%
           discrete-concentration accuracy, with continuous quantification reaching <em>MAE</em> = 0.948 pp and <em>R</em><sup>2</sup> = 0.958 on the held-out test set.
         </p>
       </div>
 
-      <h2>Publications</h2>
+      <h2 data-i18n="publications">Publications</h2>
       <ul>
         <li class="publication-item">
           <img src="contents/arch.png"
                alt="Graphical abstract: LIF spectra and hybrid ML pipeline for hazelnut oil adulteration detection"
+               data-i18n-alt="publicationAlt"
                class="pub-thumb">
           <div class="pub-text">
-            <strong>Laser-induced fluorescence spectroscopy coupled with physics-aware
+            <strong data-i18n="publicationTitle">Laser-induced fluorescence spectroscopy coupled with physics-aware
             hybrid machine learning for rapid detection and quantification of
             hazelnut oil adulteration</strong><br>
-            A. Khalaji, N. Yadollahi, A. Bavali, A. Rahmatpanahi
-            <em>Journal Name</em>, Vol., page (2026).
-            <a href="#">arXiv / DOI</a>
+            <span class="publication-original" lang="en" dir="ltr" hidden>Laser-induced fluorescence spectroscopy coupled with physics-aware hybrid machine learning for rapid detection and quantification of hazelnut oil adulteration</span>
+            <span class="citation-details" dir="ltr">A. Khalaji, N. Yadollahi, A. Bavali, A. Rahmatpanahi
+            <em>Journal Name</em>, Vol., page (2026).</span>
+            <a href="#" dir="ltr">arXiv / DOI</a>
           </div>
         </li>
       </ul>
-    
-      <h2>Teaching experience</h2>
+
+      <h2 data-i18n="teaching">Teaching experience</h2>
       <ul>
-        <li>Quantum Machine Learning (Fall Semester of 2026)</li>
-        <li>Optics (Winter Semester of 2025)</li>
-        <li>Quantum Machine Learning (Fall Semester of 2025)</li>
+        <li data-i18n="qml2026">Quantum Machine Learning (Fall Semester of 2026)</li>
+        <li data-i18n="optics2025">Optics (Winter Semester of 2025)</li>
+        <li data-i18n="qml2025">Quantum Machine Learning (Fall Semester of 2025)</li>
       </ul>
 
-      <h2>Contact</h2>
+      <h2 data-i18n="contact">Contact</h2>
       <p>
-        Department of Physics - Amirkabir University of Technology<br>
-        Tehran, Iran
+        <span data-i18n="contactAffiliation">Department of Physics - Amirkabir University of Technology</span><br>
+        <span data-i18n="location">Tehran, Iran</span>
       </p>
       <p>
-        Email: <a href="mailto:yadollahinima83@gmail.com">yadollahinima83@gmail.com</a>
+        <span data-i18n="emailLabel">Email:</span> <a href="mailto:yadollahinima83@gmail.com" dir="ltr">yadollahinima83@gmail.com</a>
       </p>
     </section>
 
     <footer>
-      <p>Maintained by <a href="https://github.com/nimayadollahi">Nima Yadollahi</a></p>
-      <p><small>Hosted on GitHub Pages</small></p>
+      <p><span data-i18n="maintained">Maintained by</span> <a href="https://github.com/nimayadollahi" data-i18n="name">Nima Yadollahi</a></p>
+      <p><small data-i18n="hosted">Hosted on GitHub Pages</small></p>
     </footer>
 
   </div>
 
   <script src="javascripts/scale.fix.js"></script>
+  <script src="javascripts/site-preferences.js" defer></script>
   <script src="javascripts/interests.js" defer></script>
 
   <!-- Custom WebGL Faint & Slow Glowing Green Fluid Simulation -->
@@ -269,7 +307,7 @@
         }
 
         vec2 fluidCoord = p * 1.2 - warp;
-        float t = u_time * 0.055; 
+        float t = u_time * 0.055;
 
         vec2 q = vec2(
           snoise(fluidCoord + vec2(0.0, t)),
