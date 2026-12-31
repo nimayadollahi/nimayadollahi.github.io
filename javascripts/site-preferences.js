@@ -215,6 +215,8 @@
   }
   function setTheme(theme, persist = true) {
     root.dataset.theme = theme === 'dark' ? 'dark' : 'light';
+    const favicon = document.getElementById('site-favicon');
+    if (favicon) favicon.href = 'contents/ny-logo-' + root.dataset.theme + '-icon.png';
     if (persist) save('nima-theme', root.dataset.theme);
     refreshThemeButton();
   }

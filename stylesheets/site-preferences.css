@@ -335,3 +335,18 @@ body > .site-topbar {
   }
 }
 /* NIMA DOCUMENT TOPBAR AND MOBILE ORDER END */
+
+/* NY personal branding: follows the site's existing theme attribute. */
+.site-topbar { display: flex; align-items: center; gap: 16px; }
+.site-topbar .site-brand { display: flex; flex: 0 0 auto; align-items: center; }
+.site-topbar .ny-logo { display: block; width: 64px; height: 64px; object-fit: contain; }
+.site-topbar .ny-logo-dark { display: none; }
+html[data-theme="dark"] .site-topbar .ny-logo-light { display: none; }
+html[data-theme="dark"] .site-topbar .ny-logo-dark { display: block; }
+.site-topbar .site-preferences { flex: 1 1 auto; min-width: 0; }
+@media (max-width: 540px) {
+  .site-topbar { gap: 10px; padding-inline: 10px; }
+  .site-topbar .ny-logo { width: 44px; height: 44px; }
+  .site-topbar .site-preferences { gap: 6px; }
+  .site-topbar select, .site-topbar button { padding-inline: 4px; }
+}

@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nima Yadollahi</title>
+  <link id="site-favicon" rel="icon" type="image/png" href="contents/ny-logo-light-icon.png">
   <script>
     // Set stored preferences before the first paint.
     (() => {
@@ -15,6 +16,7 @@
       const root = document.documentElement;
       root.dataset.theme = ['light', 'dark'].includes(theme) ? theme :
         (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.getElementById('site-favicon').href = 'contents/ny-logo-' + root.dataset.theme + '-icon.png';
       root.lang = ['en','fa','fr','de'].includes(lang) ? lang : 'en';
       root.dir = root.lang === 'fa' ? 'rtl' : 'ltr';
     })();
@@ -31,6 +33,10 @@
   <canvas id="fluid-canvas"></canvas>
 
   <div class="site-topbar">
+  <a class="site-brand" href="./" aria-label="Nima Yadollahi — Home">
+    <img class="ny-logo ny-logo-light" src="contents/ny-logo-light.webp" alt="" width="64" height="64">
+    <img class="ny-logo ny-logo-dark" src="contents/ny-logo-dark.webp" alt="" width="64" height="64">
+  </a>
   <div class="site-preferences" role="group" aria-label="Website preferences">
     <div class="language-control">
       <label for="site-language" class="preference-label" data-i18n="language">Language</label>
